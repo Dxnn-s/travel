@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Travel Map — saved reels</title>
+<meta name="description" content="Places from saved Instagram travel, nature, Chicago, urbex, Asia and cooking reels, on one filterable map.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" integrity="sha384-wgw+aLYNQ7dlhK47ZPK7FRACiq7ROZwgFNg0m04avm4CaXS+Z9Y7nMu8yNjBKYC+" crossorigin="anonymous">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%231f6b56'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div>
+      <h1>World Travel Map</h1>
+      <p class="lede" id="lede">Places pulled from saved reels.</p>
+    </div>
+    <nav class="jump" aria-label="Sections">
+      <a href="#map-sec">Map</a><a href="#table-sec">Places</a><a href="#itin-sec">Itinerary</a><a href="#tips-sec">Tips</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="quick" aria-label="Quick filters">
+    <button class="chip" data-quick="home">Near home</button>
+    <button class="chip" data-quick="ga">GA day trips</button>
+    <button class="chip" data-quick="chicago">Chicago</button>
+    <button class="chip" data-quick="free">Free</button>
+    <button class="chip" data-quick="urbex">Urbex</button>
+    <button class="chip" data-quick="anime">Anime</button>
+  </section>
+
+  <section class="layout" id="map-sec">
+    <aside class="panel filters" aria-label="Filters">
+      <label class="field"><span>Search</span><input id="f-q" type="search" placeholder="waterfall, thrift, Kyoto…" autocomplete="off"></label>
+      <label class="field"><span>Country</span><select id="f-country"></select></label>
+      <label class="field"><span>City</span><select id="f-city"></select></label>
+      <label class="field"><span>Category</span><select id="f-cat"></select></label>
+      <label class="field"><span>Tag</span><select id="f-tag"></select></label>
+      <label class="field"><span>Verification</span><select id="f-ver"></select></label>
+      <div class="filter-foot">
+        <p class="count" id="count">—</p>
+        <button class="btn" id="reset">Reset</button>
+      </div>
+    </aside>
+    <div class="panel map-panel">
+      <div id="map" role="region" aria-label="Map of places"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="panel">
+      <h2>By country</h2>
+      <ol class="bars" id="by-country"></ol>
+    </div>
+    <div class="panel">
+      <h2>By category</h2>
+      <ol class="bars" id="by-cat"></ol>
+    </div>
+  </section>
+
+  <section id="table-sec" class="block">
+    <div class="block-head">
+      <h2>Places <span class="muted" id="table-count"></span></h2>
+      <p class="muted small">Click a column to sort. Click a name to show it on the map.</p>
+    </div>
+    <div class="panel table-panel">
+      <div class="table-scroll">
+        <table id="tbl">
+          <thead><tr>
+            <th data-sort="name">Place</th><th data-sort="city">City</th><th data-sort="country">Country</th>
+            <th data-sort="category">Category</th><th data-sort="verification">Status</th><th data-sort="km">From home</th><th>Links</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="table-foot"><button class="btn" id="more">Show more</button></div>
+    </div>
+  </section>
+
+  <section id="itin-sec" class="block">
+    <div class="block-head">
+      <h2>Itinerary</h2>
+      <p class="muted small">Pick a city or area and a number of days. Pinned places are grouped by distance into days and ordered by nearest neighbour. Opening hours, closures and travel times are not checked, so treat it as a first draft.</p>
+    </div>
+    <div class="panel">
+      <div class="itin-controls">
+        <label class="field"><span>City or area</span><select id="i-area"></select></label>
+        <label class="field narrow"><span>Days</span><select id="i-days"></select></label>
+        <label class="field narrow"><span>Stops per day (max)</span><select id="i-max"></select></label>
+        <button class="btn primary" id="i-go">Build</button>
+      </div>
+      <div id="itin-out"></div>
+    </div>
+  </section>
+
+  <section id="tips-sec" class="block">
+    <div class="block-head">
+      <h2>Tips</h2>
+      <p class="muted small">General advice from the reels, grouped by country and topic, each linked to its source.</p>
+    </div>
+    <div class="panel">
+      <label class="field tips-pick"><span>Country</span><select id="t-country"></select></label>
+      <div id="tips-out"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p class="muted small" id="foot">Data updated —. Map data © OpenStreetMap contributors.</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
