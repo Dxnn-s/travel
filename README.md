@@ -9,17 +9,22 @@ What it does:
 - Counts by country and category (click a bar to filter), and a sortable table that follows the filters.
 - An itinerary generator: pick a city, region, country or the current filters plus a number of days. Pinned places are grouped into days by proximity (k-means) and ordered by nearest neighbour. Opening hours, closures and transit are not checked.
 - Travel tips by country and topic, each linked to its source reel.
+- Optional accounts, once Supabase is configured (see [SETUP.md](SETUP.md)): sign up with email and a password or an email link, save places and mark them visited, add friends by username, and plan a trip as a party. With the placeholders left in `js/config.js`, none of that is shown and the map stays read-only.
 
 ## Files
 
 ```
 index.html
 css/style.css
+js/config.js                # Supabase URL and anon key; placeholders keep the map read-only
 js/app.js
+js/social.js                # accounts, friends and parties
 data/world_places.json      # the site reads this
 data/world_tips.json        # the site reads this
 data/world_places.geojson   # download copy (points with lat/lon only)
 data/world_places.csv       # download copy
+supabase/schema.sql         # tables, Row Level Security, invite-by-code
+SETUP.md                    # how to turn accounts on
 .nojekyll                   # tells GitHub Pages to serve files as-is
 ```
 

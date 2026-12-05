@@ -38,6 +38,17 @@
   function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : "#"; }
   function group(p) { return CAT_GROUP[p.category] || "Cities & areas"; }
   function color(p) { return GROUP_COLOR[group(p)]; }
+  function markerOpts(p) {
+    var base = { radius: 7, color: "#ffffff", weight: 1.5, dashArray: null, fillColor: color(p), fillOpacity: 0.92 };
+    if (window.TravelSocial && window.TravelSocial.markerStyle) return window.TravelSocial.markerStyle(p, base) || base;
+    return base;
+  }
+  function restyleMarkers() {
+    ALL.forEach(function (p) {
+      var m = markers[p._i];
+      if (m) m.setStyle(markerOpts(p));
+    });
+  }
   function pinned(p) { return typeof p.lat === "number" && typeof p.lon === "number"; }
   function uniq(arr) { return Array.from(new Set(arr.filter(Boolean))); }
   function countBy(arr, fn) { var m = {}; arr.forEach(function (x) { [].concat(fn(x)).forEach(function (k) { if (k) m[k] = (m[k] || 0) + 1; }); }); return m; }
@@ -93,7 +104,7 @@
     cluster = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 44, spiderfyOnMaxZoom: true });
     map.addLayer(cluster);
     ALL.filter(pinned).forEach(function (p) {
-      var m = L.circleMarker([p.lat, p.lon], { radius: 7, color: "#ffffff", weight: 1.5, fillColor: color(p), fillOpacity: 0.92 });
+      var m = L.circleMarker([p.lat, p.lon], markerOpts(p));
       m.bindPopup(function () { return popup(p); }, { maxWidth: 320, autoPanPadding: [24, 24] });
       markers[p._i] = m;
     });
@@ -105,7 +116,11 @@
     $("f-cat").addEventListener("change", function (e) { state.cat = e.target.value; apply(true); });
     $("f-tag").addEventListener("change", function (e) { state.tag = e.target.value; apply(true); });
     $("f-ver").addEventListener("change", function (e) { state.ver = e.target.value; apply(true); });
-    $("reset").addEventListener("click", function () { resetFilters(); apply(true); });
+    $("reset").addEventListener("click", function () {
+      resetFilters();
+      if (window.TravelSocial && window.TravelSocial.onReset) window.TravelSocial.onReset();
+      apply(true);
+    });
     Array.prototype.forEach.call(document.querySelectorAll("[data-quick]"), function (b) {
       b.setAttribute("aria-pressed", "false");
       b.addEventListener("click", function () {
@@ -123,6 +138,21 @@
 
     initItinerary();
     initTips();
+    var byId = {};
+    ALL.forEach(function (p) { if (p.id) byId[p.id] = p; });
+    window.TravelMap = {
+      map: map,
+      cluster: cluster,
+      markers: markers,
+      places: ALL,
+      byId: byId,
+      passes: function (p, skip) { return matches(p, skip); },
+      focus: focusPlace,
+      restyle: restyleMarkers,
+      renderTable: renderTable,
+      rerender: function (fit) { apply(!!fit); }
+    };
+    if (window.TravelSocial && window.TravelSocial.start) window.TravelSocial.start(window.TravelMap);
     apply(true);
   }
 
@@ -151,6 +181,7 @@
     if (state.tag && !has(p.tags, state.tag)) return false;
     if (state.ver && p.verification !== state.ver) return false;
     if (state.quick && !QUICK[state.quick].test(p)) return false;
+    if (skip !== "track" && window.TravelSocial && window.TravelSocial.pass && !window.TravelSocial.pass(p)) return false;
     return true;
   }
 
@@ -162,13 +193,15 @@
     cluster.addLayers(pins.map(function (p) { return markers[p._i]; }));
     $("count").textContent = filtered.length + " places · " + pins.length + " on the map";
     if (fit) {
-      var any = state.q || state.country || state.city || state.cat || state.tag || state.ver || state.quick;
+      var tracked = window.TravelSocial && window.TravelSocial.trackActive && window.TravelSocial.trackActive();
+      var any = state.q || state.country || state.city || state.cat || state.tag || state.ver || state.quick || tracked;
       if (any && pins.length) map.fitBounds(L.latLngBounds(pins.map(function (p) { return [p.lat, p.lon]; })).pad(0.15), { maxZoom: 13 });
       else if (!any) map.setView([25, 10], 2);
     }
     limit = 100;
     renderBars();
     renderTable();
+    if (window.TravelSocial && window.TravelSocial.onApply) window.TravelSocial.onApply();
   }
 
   function renderBars() {
@@ -203,6 +236,9 @@
       if (th.getAttribute("data-sort") === k) th.setAttribute("aria-sort", d > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort");
     });
     $("table-count").textContent = "(" + rows.length + ")";
+    var showMine = window.TravelSocial && window.TravelSocial.tableOn && window.TravelSocial.tableOn();
+    var thMine = document.querySelector("#tbl th[data-social]");
+    if (thMine) thMine.hidden = !showMine;
     var tb = document.querySelector("#tbl tbody");
     tb.innerHTML = rows.slice(0, limit).map(function (p) {
       var name = pinned(p) ? '<button type="button" class="pname" data-i="' + p._i + '">' + esc(p.name) + "</button>" : '<span class="pname nopin" title="No reliable map pin">' + esc(p.name) + "</span>";
@@ -210,7 +246,8 @@
         "<td>" + esc(p.city || "—") + "</td><td>" + esc(p.country) + '</td><td class="col-hide">' + esc(p.category) + "</td>" +
         '<td><span class="status ' + esc(p.verification) + '">' + esc(p.verification) + "</span></td>" +
         '<td class="num col-hide">' + (p._km == null ? "—" : p._km.toLocaleString() + " km") + "</td>" +
-        '<td class="links">' + mapsLink(p).replace("Google Maps", "Maps") + reelLinks(p) + "</td></tr>";
+        '<td class="links">' + mapsLink(p).replace("Google Maps", "Maps") + reelLinks(p) + "</td>" +
+        (showMine ? '<td class="marks">' + window.TravelSocial.tableCell(p) + "</td>" : "") + "</tr>";
     }).join("");
     Array.prototype.forEach.call(document.querySelectorAll("#tbl thead th"), function (th, i) { th.classList.toggle("col-hide", i === 3 || i === 5); });
     $("more").parentNode.hidden = rows.length <= limit;
@@ -240,7 +277,9 @@
       '<div class="where">' + esc(where) + "</div>" +
       '<div class="meta"><i class="dot" style="background:' + color(p) + '"></i>' + esc(p.category) + ' · <span class="status ' + esc(p.verification) + '">' + esc(p.verification) + "</span>" +
       ((p.tags || []).length ? " · " + esc(p.tags.slice(0, 4).join(", ")) : "") + "</div>" +
-      bits.join("") + '<div class="links">' + mapsLink(p) + reelLinks(p) + "</div></div>";
+      bits.join("") +
+      ((window.TravelSocial && window.TravelSocial.popupExtra) ? window.TravelSocial.popupExtra(p) : "") +
+      '<div class="links">' + mapsLink(p) + reelLinks(p) + "</div></div>";
   }
 
   // ---------- itinerary ----------
