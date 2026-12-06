@@ -375,3 +375,10 @@ td.marks .mini { margin: 0 4px 4px 0; }
 .hero.none { height: 72px; }
 .tip-text { width: 148px; }
 .tip-card:not(:has(img)) .tip-text { width: auto; max-width: 220px; }
+
+/* gallery: Wikimedia photo plus frames from the reels */
+.gallery { display: flex; gap: 8px; padding: 8px 8px 0; overflow-x: auto; }
+.gallery button { flex: none; padding: 0; border: 0; cursor: pointer; border-radius: 8px; overflow: hidden; background: var(--line-soft); box-shadow: 0 0 0 1px var(--line); opacity: 0.75; }
+.gallery button:hover { opacity: 1; }
+.gallery button[aria-pressed="true"] { opacity: 1; box-shadow: 0 0 0 2px var(--accent); }
+.gallery img { display: block; width: 80px; height: 60px; object-fit: cover; }

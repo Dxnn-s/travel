@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var ctx = null, PHOTOS = {}, REELS = { unavailable: [] }, el = {}, current = null, lastFocus = null, reelIdx = 0;
+  var galleryImgs = [], ctx = null, FRAMES = {}, PHOTOS = {}, REELS = { unavailable: [] }, el = {}, current = null, lastFocus = null, reelIdx = 0;
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : "#"; }
@@ -16,7 +16,21 @@
   function reelUrl(code) { return "https://www.instagram.com/reel/" + code + "/"; }
   function setPhotos(map) { PHOTOS = map || {}; }
   function setReelStatus(o) { REELS = o && o.unavailable ? o : { unavailable: [] }; }
+  function setFrames(map) { FRAMES = map || {}; }
   function photoOf(p) { return p && PHOTOS[p.id] || null; }
+  // All images for a place: the Wikimedia photo first, then frames from its reels.
+  function imagesOf(p) {
+    var out = [], ph = photoOf(p);
+    if (ph) out.push({ kind: "wiki", src: ph.url, thumb: ph.thumb || ph.url, w: ph.w || 960, h: ph.h || 720,
+      alt: "Photo of " + (ph.title || p.name),
+      credit: 'Photo: ' + (ph.artist ? esc(ph.artist) + " · " : "") + '<a href="' + esc(safeUrl(ph.license_url || ph.page)) + '" target="_blank" rel="noopener">' + esc(ph.license) + '</a> · <a href="' + esc(safeUrl(ph.page)) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' });
+    (FRAMES[p.id] || []).forEach(function (f) {
+      var who = /^[A-Za-z0-9._]+$/.test(f.handle || "") && !/^\d+$/.test(f.handle) ? "@" + f.handle + "\u2019s reel" : "an Instagram reel";
+      out.push({ kind: "reel", src: f.img, thumb: f.thumb, w: f.w || 720, h: f.h || 540, alt: "Frame from a reel about " + p.name,
+        credit: 'Frame from <a href="' + esc(safeUrl(f.reel)) + '" target="_blank" rel="noopener">' + esc(who) + "</a>" + (f.match === "reel" ? " · the reel covers several places" : "") });
+    });
+    return out;
+  }
   function whereOf(p) {
     return [p.neighborhood, p.city, p.region, p.country].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ");
   }
@@ -26,13 +40,13 @@
 
   /* small square / wide thumbnails used by the table and map hover cards */
   function thumb(p, cls) {
-    var ph = photoOf(p);
-    if (ph) return '<img class="' + cls + '" src="' + esc(ph.url) + '" alt="" loading="lazy" decoding="async" width="' + esc(ph.w || 640) + '" height="' + esc(ph.h || 480) + '">';
+    var im = imagesOf(p)[0];
+    if (im) return '<img class="' + cls + '" src="' + esc(im.thumb) + '" alt="" loading="lazy" decoding="async" width="' + esc(im.w) + '" height="' + esc(im.h) + '">';
     return '<span class="' + cls + ' ph" style="--tint:' + ctx.color(p) + '" aria-hidden="true">' + esc((p.name || "?").charAt(0).toUpperCase()) + "</span>";
   }
   function tipHtml(p) {
-    var ph = photoOf(p);
-    return '<div class="tip-card">' + (ph ? '<img src="' + esc(ph.url) + '" alt="" width="' + esc(ph.w || 640) + '" height="' + esc(ph.h || 480) + '">' : "") +
+    var im = imagesOf(p)[0];
+    return '<div class="tip-card">' + (im ? '<img src="' + esc(im.thumb) + '" alt="" width="' + esc(im.w) + '" height="' + esc(im.h) + '">' : "") +
       '<div class="tip-text"><strong>' + esc(p.name) + '</strong><span>' + esc([p.city, p.country].filter(Boolean).join(", ")) + "</span></div></div>";
   }
 
@@ -53,9 +67,18 @@
   }
 
   function onClick(e) {
-    var t = e.target && e.target.closest ? e.target.closest("[data-reel-tab], [data-detail-copy], [data-detail-map]") : null;
+    var t = e.target && e.target.closest ? e.target.closest("[data-reel-tab], [data-detail-copy], [data-detail-map], [data-gal]") : null;
     if (!t || !current) return;
     if (t.hasAttribute("data-reel-tab")) { reelIdx = +t.getAttribute("data-reel-tab"); renderReels(); return; }
+    if (t.hasAttribute("data-gal")) {
+      var g = galleryImgs[+t.getAttribute("data-gal")], hi = $("hero-img"), hc = $("hero-credit"), fig = hi && hi.closest("figure");
+      if (g && hi) {
+        if (fig) fig.hidden = false;
+        hi.src = g.src; hi.width = g.w; hi.height = g.h; hi.alt = g.alt; if (hc) hc.innerHTML = g.credit;
+        Array.prototype.forEach.call(el.scroll.querySelectorAll("[data-gal]"), function (b) { b.setAttribute("aria-pressed", String(b === t)); });
+      }
+      return;
+    }
     if (t.hasAttribute("data-detail-copy")) { copyLink(t); return; }
     if (t.hasAttribute("data-detail-map")) { ctx.showOnMap(current); }
   }
@@ -76,11 +99,16 @@
   }
 
   function render() {
-    var p = current, ph = photoOf(p), sources = (p.sources || []).filter(function (u) { return reelCode(u); });
+    var p = current, imgs = imagesOf(p), sources = (p.sources || []).filter(function (u) { return reelCode(u); });
     var html = "";
-    if (ph) {
-      html += '<figure class="hero"><img id="hero-img" src="' + esc(ph.url) + '" width="' + esc(ph.w || 640) + '" height="' + esc(ph.h || 480) + '" alt="' + esc("Photo of " + (ph.title || p.name)) + '">' +
-        '<figcaption>Photo: ' + (ph.artist ? esc(ph.artist) + " · " : "") + '<a href="' + esc(safeUrl(ph.license_url || ph.page)) + '" target="_blank" rel="noopener">' + esc(ph.license) + '</a> · <a href="' + esc(safeUrl(ph.page)) + '" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>';
+    if (imgs.length) {
+      var im = imgs[0];
+      html += '<figure class="hero"><img id="hero-img" src="' + esc(im.src) + '" width="' + esc(im.w) + '" height="' + esc(im.h) + '" alt="' + esc(im.alt) + '"><figcaption id="hero-credit">' + im.credit + "</figcaption></figure>";
+      if (imgs.length > 1) {
+        html += '<div class="gallery" role="group" aria-label="Photos">' + imgs.map(function (g, i) {
+          return '<button type="button" data-gal="' + i + '" aria-pressed="' + (i === 0) + '" aria-label="' + esc(g.kind === "wiki" ? "Photo" : "Reel frame " + i) + '"><img src="' + esc(g.thumb) + '" alt="" loading="lazy" width="80" height="60"></button>';
+        }).join("") + "</div>";
+      }
     } else {
       html += '<div class="hero none" style="--tint:' + ctx.color(p) + '"><span>' + esc(p.category) + "</span></div>";
     }
@@ -100,6 +128,7 @@
     el.scroll.innerHTML = html;
     var img = $("hero-img");
     if (img) img.addEventListener("error", function () { var f = img.closest("figure"); if (f) f.hidden = true; });
+    galleryImgs = imgs;
     reelIdx = 0;
     if (sources.length) renderReels();
   }
@@ -166,7 +195,7 @@
 
   window.PlaceDetail = {
     init: function (c) { ctx = c; build(); fromHash(); },
-    setPhotos: setPhotos, setReelStatus: setReelStatus, photoOf: photoOf, thumb: thumb, tipHtml: tipHtml,
+    setPhotos: setPhotos, setFrames: setFrames, setReelStatus: setReelStatus, photoOf: photoOf, thumb: thumb, tipHtml: tipHtml,
     open: open, close: close, refresh: refresh, current: function () { return current; },
     reelCode: reelCode
   };
