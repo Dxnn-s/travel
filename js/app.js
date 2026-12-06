@@ -68,9 +68,10 @@
     fetch("data/world_places.json").then(function (r) { if (!r.ok) throw new Error("places " + r.status); return r.json(); }),
     fetch("data/world_tips.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
     fetch("data/place_photos.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
-    fetch("data/reel_status.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    fetch("data/reel_status.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+    fetch("data/reel_frames.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (res) {
-    if (window.PlaceDetail) { window.PlaceDetail.setPhotos(res[2] || {}); window.PlaceDetail.setReelStatus(res[3] || {}); }
+    if (window.PlaceDetail) { window.PlaceDetail.setPhotos(res[2] || {}); window.PlaceDetail.setReelStatus(res[3] || {}); window.PlaceDetail.setFrames(res[4] || {}); }
     ALL = res[0].map(function (p, i) {
       p._i = i;
       p._km = typeof p.km_from_home === "number" ? p.km_from_home : (pinned(p) ? Math.round(km(HOME, [p.lat, p.lon])) : null);

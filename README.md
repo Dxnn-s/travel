@@ -24,6 +24,8 @@ data/world_places.json      # the site reads this
 data/world_tips.json        # the site reads this
 data/place_photos.json      # Wikimedia Commons photo per place id (URL, author, licence); the site reads this
 data/reel_status.json       # reels Instagram reported as removed when last checked; optional
+data/reel_frames.json       # frames taken from the source reels, per place id (image paths, @handle, reel link)
+img/reels/                  # those frames: <reelcode>_<n>.jpg (720x540) and _t.jpg (240x180)
 tools/fetch_photos.py       # rebuilds place_photos.json from world_places.json
 data/world_places.geojson   # download copy (points with lat/lon only)
 data/world_places.csv       # download copy
@@ -42,6 +44,8 @@ Replace the files in `data/` with new exports of the same names from the master 
 
 - **Photos** are not stored in this repo. `data/place_photos.json` maps a place `id` to a ~640 px thumbnail on `upload.wikimedia.org` plus the author, licence and Commons page, which the panel shows under the photo. A place only gets a photo when a Wikipedia article has the same name *and* sits near the place's pin, so many cafes and shops have none (they show a tinted tile instead). Rebuild with `python3 tools/fetch_photos.py data/world_places.json data/place_photos.json` (about 45 minutes, results are cached).
 - **Reels** are embedded with Instagram's own iframe (`https://www.instagram.com/reel/<code>/embed/`), created only when a detail panel opens. Nothing from Instagram is downloaded or stored here, and the "Open on Instagram" link is always shown. `data/reel_status.json` lists reel codes that Instagram reported as removed or private at the time of the check; those show a note instead of an empty frame.
+
+- **Reel frames** fill in places that have no Wikimedia photo, and appear as extra gallery images on those that do. For each reel the box downloaded the video, sampled a frame about every 1.5 s, scored them (sharpness, brightness, OCR text area, faces), kept the best, cropped it to 4:3 and deleted the video. Where on-screen text names the place (or the reel only covers that one place) the entry is `match: "place"`; for list reels where the frame can't be tied to a place it is `match: "reel"`, and the panel says so. Each frame is credited to the creator and links to the reel. The scripts are in `tools/reel_frames/` (they need yt-dlp, ffmpeg, OpenCV, RapidOCR and the YuNet face model). Photo-carousel posts and removed reels can't be fetched without an Instagram login, so those places have no frame.
 
 ## Schema summary (`world_places.json`)
 
