@@ -4,7 +4,7 @@ A static map of places saved from Instagram reels (travel, nature, Chicago, urbe
 
 What it does:
 
-- Leaflet map on OpenStreetMap tiles, with clustered markers colored by category group. A popup shows the name, place, category, verification, notes, a Google Maps link and the source reel links.
+- Leaflet map on OpenStreetMap tiles, with clustered markers colored by category group. Hovering a pin shows a small photo card. Clicking a pin, or a row in the Places table, opens a detail panel (a bottom sheet on phones) with a photo, the notes, a Google Maps button, the embedded reels and save / visited / add-to-party buttons. Every place has a shareable link such as `#place=<id>`.
 - Filters for country, city, category, tag and verification, plus a search box and quick buttons: Near home (the `Atlanta metro` tag), GA day trips (the `Atlanta day trip` tag or region Georgia outside the metro), Chicago, Free, Urbex and Anime.
 - Counts by country and category (click a bar to filter), and a sortable table that follows the filters.
 - An itinerary generator: pick a city, region, country or the current filters plus a number of days. Pinned places are grouped into days by proximity (k-means) and ordered by nearest neighbour. Opening hours, closures and transit are not checked.
@@ -18,9 +18,13 @@ index.html
 css/style.css
 js/config.js                # Supabase URL and anon key; placeholders keep the map read-only
 js/app.js
+js/detail.js                # place detail panel: photo, facts, reel embeds
 js/social.js                # accounts, friends and parties
 data/world_places.json      # the site reads this
 data/world_tips.json        # the site reads this
+data/place_photos.json      # Wikimedia Commons photo per place id (URL, author, licence); the site reads this
+data/reel_status.json       # reels Instagram reported as removed when last checked; optional
+tools/fetch_photos.py       # rebuilds place_photos.json from world_places.json
 data/world_places.geojson   # download copy (points with lat/lon only)
 data/world_places.csv       # download copy
 supabase/schema.sql         # tables, Row Level Security, invite-by-code
@@ -32,7 +36,12 @@ Leaflet 1.9.4 and Leaflet.markercluster 1.5.3 load from unpkg with SRI hashes. A
 
 ## Updating
 
-Replace the four files in `data/` with new exports of the same names from the master database, then commit. Nothing needs to be rebuilt. To preview locally, run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Opening `index.html` straight from disk will not work, because browsers block `fetch()` on `file://`.
+Replace the files in `data/` with new exports of the same names from the master database, then commit. Nothing needs to be rebuilt. To preview locally, run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Opening `index.html` straight from disk will not work, because browsers block `fetch()` on `file://`.
+
+## Photos and reels
+
+- **Photos** are not stored in this repo. `data/place_photos.json` maps a place `id` to a ~640 px thumbnail on `upload.wikimedia.org` plus the author, licence and Commons page, which the panel shows under the photo. A place only gets a photo when a Wikipedia article has the same name *and* sits near the place's pin, so many cafes and shops have none (they show a tinted tile instead). Rebuild with `python3 tools/fetch_photos.py data/world_places.json data/place_photos.json` (about 45 minutes, results are cached).
+- **Reels** are embedded with Instagram's own iframe (`https://www.instagram.com/reel/<code>/embed/`), created only when a detail panel opens. Nothing from Instagram is downloaded or stored here, and the "Open on Instagram" link is always shown. `data/reel_status.json` lists reel codes that Instagram reported as removed or private at the time of the check; those show a note instead of an empty frame.
 
 ## Schema summary (`world_places.json`)
 

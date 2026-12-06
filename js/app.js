@@ -66,8 +66,11 @@
   // ---------- load ----------
   Promise.all([
     fetch("data/world_places.json").then(function (r) { if (!r.ok) throw new Error("places " + r.status); return r.json(); }),
-    fetch("data/world_tips.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    fetch("data/world_tips.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+    fetch("data/place_photos.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+    fetch("data/reel_status.json").then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (res) {
+    if (window.PlaceDetail) { window.PlaceDetail.setPhotos(res[2] || {}); window.PlaceDetail.setReelStatus(res[3] || {}); }
     ALL = res[0].map(function (p, i) {
       p._i = i;
       p._km = typeof p.km_from_home === "number" ? p.km_from_home : (pinned(p) ? Math.round(km(HOME, [p.lat, p.lon])) : null);
@@ -105,7 +108,9 @@
     map.addLayer(cluster);
     ALL.filter(pinned).forEach(function (p) {
       var m = L.circleMarker([p.lat, p.lon], markerOpts(p));
-      m.bindPopup(function () { return popup(p); }, { maxWidth: 320, autoPanPadding: [24, 24] });
+      // click opens the detail panel; hover (mouse only) shows a small photo card
+      m.on("click", function () { openDetail(p, { fromMarker: true }); });
+      if (window.PlaceDetail) m.bindTooltip(function () { return window.PlaceDetail.tipHtml(p); }, { direction: "top", offset: [0, -8], opacity: 1, className: "tip" });
       markers[p._i] = m;
     });
 
@@ -148,10 +153,18 @@
       byId: byId,
       passes: function (p, skip) { return matches(p, skip); },
       focus: focusPlace,
+      openDetail: function (id) { var p = byId[id]; if (p) openDetail(p, {}); },
+      closeDetail: function () { if (window.PlaceDetail) window.PlaceDetail.close(); },
+      refreshDetail: function () { if (window.PlaceDetail) window.PlaceDetail.refresh(); },
       restyle: restyleMarkers,
       renderTable: renderTable,
       rerender: function (fit) { apply(!!fit); }
     };
+    if (window.PlaceDetail) window.PlaceDetail.init({
+      byId: byId, color: color, pinned: pinned,
+      showOnMap: function (p) { if (markers[p._i]) { window.PlaceDetail.close(); focusPlace(p._i, true); } },
+      onOpen: onDetailOpen, onClose: onDetailClose
+    });
     if (window.TravelSocial && window.TravelSocial.start) window.TravelSocial.start(window.TravelMap);
     apply(true);
   }
@@ -241,8 +254,9 @@
     if (thMine) thMine.hidden = !showMine;
     var tb = document.querySelector("#tbl tbody");
     tb.innerHTML = rows.slice(0, limit).map(function (p) {
-      var name = pinned(p) ? '<button type="button" class="pname" data-i="' + p._i + '">' + esc(p.name) + "</button>" : '<span class="pname nopin" title="No reliable map pin">' + esc(p.name) + "</span>";
-      return "<tr><td>" + name + '<span class="sub">' + esc(trunc(p.what_to_do, 110)) + "</span></td>" +
+      var name = '<button type="button" class="pname" data-i="' + p._i + '">' + esc(p.name) + "</button>" + (pinned(p) ? "" : ' <span class="nopin-tag" title="No reliable map pin">no pin</span>');
+      var thumb = window.PlaceDetail ? window.PlaceDetail.thumb(p, "row-thumb") : "";
+      return '<tr data-i="' + p._i + '"><td><div class="place-cell">' + thumb + '<div class="place-txt">' + name + '<span class="sub">' + esc(trunc(p.what_to_do, 110)) + "</span></div></div></td>" +
         "<td>" + esc(p.city || "—") + "</td><td>" + esc(p.country) + '</td><td class="col-hide">' + esc(p.category) + "</td>" +
         '<td><span class="status ' + esc(p.verification) + '">' + esc(p.verification) + "</span></td>" +
         '<td class="num col-hide">' + (p._km == null ? "—" : p._km.toLocaleString() + " km") + "</td>" +
@@ -253,33 +267,54 @@
     $("more").parentNode.hidden = rows.length <= limit;
     $("more").textContent = "Show more (" + (rows.length - limit) + " left)";
     Array.prototype.forEach.call(tb.querySelectorAll("button.pname"), function (b) {
-      b.addEventListener("click", function () { focusPlace(+b.getAttribute("data-i")); });
+      b.addEventListener("click", function () { openDetail(ALL[+b.getAttribute("data-i")], {}); });
+    });
+    Array.prototype.forEach.call(tb.querySelectorAll("tr[data-i]"), function (tr) {
+      tr.addEventListener("click", function (e) {
+        if (e.target.closest("a, button, input, select, textarea")) return;
+        openDetail(ALL[+tr.getAttribute("data-i")], {});
+      });
     });
   }
 
-  function focusPlace(i) {
+  // ---------- detail panel ----------
+  var selRing = null;
+  function openDetail(p, opts) {
+    if (!p) return;
+    if (window.PlaceDetail) window.PlaceDetail.open(p, opts || {});
+    else if (markers[p._i]) markers[p._i].openPopup && markers[p._i].openPopup();
+  }
+  function onDetailOpen(p, opts) {
+    if (!map || !pinned(p)) { clearRing(); return; }
+    var ll = [p.lat, p.lon];
+    if (!selRing) selRing = L.circleMarker(ll, { radius: 13, color: "#1f6b56", weight: 2, fillOpacity: 0, interactive: false }).addTo(map);
+    else selRing.setLatLng(ll);
+    if (opts && opts.fromMarker) { keepClear(ll); return; }
+    if (opts && opts.fromHash) {
+      var m = markers[p._i];
+      if (m && !cluster.hasLayer(m)) cluster.addLayer(m);
+      map.setView(ll, 12);
+      keepClear(ll, 12);
+    }
+  }
+  // nudge the map so the selected pin is not hidden under the panel
+  function keepClear(ll, z) {
+    setTimeout(function () {
+      var panel = document.getElementById("detail"); if (!panel || panel.hidden) return;
+      var pr = panel.getBoundingClientRect(), mr = map.getContainer().getBoundingClientRect();
+      if (pr.width > window.innerWidth * 0.7) return; // phone bottom sheet: handled below
+      var pt = map.latLngToContainerPoint(ll), px = mr.left + pt.x;
+      if (px > pr.left - 24) map.panBy([px - (pr.left - 120), 0], { animate: true });
+    }, 50);
+  }
+  function onDetailClose() { clearRing(); }
+  function clearRing() { if (selRing && map) { map.removeLayer(selRing); selRing = null; } }
+
+  function focusPlace(i, keepOpen) {
     var m = markers[i]; if (!m) return;
     document.getElementById("map-sec").scrollIntoView({ behavior: "smooth", block: "start" });
     if (!cluster.hasLayer(m)) cluster.addLayer(m);
-    cluster.zoomToShowLayer(m, function () { m.openPopup(); });
-  }
-
-  function popup(p) {
-    var where = [p.neighborhood, p.city, p.region, p.country].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ");
-    var bits = [];
-    if (p.what_to_do) bits.push("<p>" + esc(trunc(p.what_to_do, 260)) + "</p>");
-    if (p.price) bits.push('<p><span class="k">Price</span> ' + esc(trunc(p.price, 140)) + "</p>");
-    if (p.hours) bits.push('<p><span class="k">Hours</span> ' + esc(trunc(p.hours, 140)) + "</p>");
-    if (p.best_time) bits.push('<p><span class="k">Best time</span> ' + esc(trunc(p.best_time, 140)) + "</p>");
-    if (p.tips) bits.push('<p><span class="k">Tips</span> ' + esc(trunc(p.tips, 220)) + "</p>");
-    if (p.verification !== "verified" && p.verification_note) bits.push('<p><span class="k">Note</span> ' + esc(trunc(p.verification_note, 200)) + "</p>");
-    return '<div class="pop"><h3>' + esc(p.name) + (p.native_name && p.native_name !== p.name ? ' <span class="muted">' + esc(p.native_name) + "</span>" : "") + "</h3>" +
-      '<div class="where">' + esc(where) + "</div>" +
-      '<div class="meta"><i class="dot" style="background:' + color(p) + '"></i>' + esc(p.category) + ' · <span class="status ' + esc(p.verification) + '">' + esc(p.verification) + "</span>" +
-      ((p.tags || []).length ? " · " + esc(p.tags.slice(0, 4).join(", ")) : "") + "</div>" +
-      bits.join("") +
-      ((window.TravelSocial && window.TravelSocial.popupExtra) ? window.TravelSocial.popupExtra(p) : "") +
-      '<div class="links">' + mapsLink(p) + reelLinks(p) + "</div></div>";
+    cluster.zoomToShowLayer(m, function () { if (!keepOpen) openDetail(ALL[i], { fromMarker: true }); });
   }
 
   // ---------- itinerary ----------
