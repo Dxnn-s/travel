@@ -233,6 +233,7 @@
       if (code) openPartyCode(code, { scroll: false });
       if (recovery) openSheet("you");
       else if (sheetOpen) renderSheet({ force: true });
+      if (api && api.refreshDetail) api.refreshDetail();
     });
   }
   function leave() {
@@ -250,7 +251,7 @@
     showTrack(false);
     syncTrackUI();
     syncLegend();
-    if (api) { api.restyle(); api.rerender(false); }
+    if (api) { api.restyle(); api.rerender(false); if (api.refreshDetail) api.refreshDetail(); }
     syncFriendLayer();
     hideParty({ clearQuery: false });
     if (sheetOpen) renderSheet({ force: true });
@@ -780,7 +781,7 @@
     return '<form id="activity-form" class="stack">' +
       field("Find a place", '<input id="act-search" type="search" placeholder="waterfall, Kyoto…" autocomplete="off">') +
       '<div class="results" id="place-results"></div>' + linked +
-      field("Activity", '<input id="act-title" name="title" type="text" required maxlength="140" placeholder="Morning at the market">') +
+      field("Activity", '<input id="act-title" name="title" type="text" required maxlength="140" placeholder="Morning at the market" value="' + esc(draft.placeId ? draft.placeName : "") + '">') +
       field("Notes, optional", '<textarea name="notes" maxlength="2000"></textarea>') +
       '<div class="inline-form">' + field("Latitude", '<input id="act-lat" name="lat" type="text" inputmode="decimal" autocomplete="off">') + field("Longitude", '<input id="act-lon" name="lon" type="text" inputmode="decimal" autocomplete="off">') + "</div>" +
       '<div class="row-actions"><button type="button" class="btn" data-use-center>Use map center</button><button class="btn primary" type="submit">Add activity</button></div></form>';
@@ -822,7 +823,7 @@
   function onClick(e) {
     var t = e.target && e.target.closest ? e.target : (e.target && e.target.parentElement);
     if (!t || !t.closest) return;
-    var hit = t.closest("[data-open-auth], [data-mark], [data-track], [data-sheet-tab], [data-auth-mode], [data-auth-toggle], [data-forgot], [data-oauth], [data-sign-out], [data-friend-accept], [data-friend-decline], [data-friend-cancel], [data-friend-remove], [data-party-open], [data-party-accept], [data-party-decline], [data-party-back], [data-party-delete], [data-party-leave], [data-join-code], [data-member-remove], [data-copy], [data-place-pick], [data-place-clear], [data-use-center], [data-act-join], [data-act-leave], [data-act-done], [data-act-reopen], [data-act-delete], [data-act-map]");
+    var hit = t.closest("[data-open-auth], [data-mark], [data-track], [data-sheet-tab], [data-auth-mode], [data-auth-toggle], [data-forgot], [data-oauth], [data-sign-out], [data-friend-accept], [data-friend-decline], [data-friend-cancel], [data-friend-remove], [data-party-open], [data-party-accept], [data-party-decline], [data-party-back], [data-party-delete], [data-party-leave], [data-join-code], [data-member-remove], [data-copy], [data-place-pick], [data-place-clear], [data-use-center], [data-act-join], [data-act-leave], [data-act-done], [data-act-reopen], [data-act-delete], [data-act-map], [data-propose]");
     if (!hit) return;
     if (hit.hasAttribute("data-open-auth")) { e.preventDefault(); openSheet("you"); return; }
     if (hit.hasAttribute("data-mark")) { e.preventDefault(); e.stopPropagation(); toggleMark(hit.getAttribute("data-id"), hit.getAttribute("data-mark")); return; }
@@ -863,6 +864,7 @@
     if (hit.hasAttribute("data-act-reopen")) { setActivityStatus(hit.getAttribute("data-act-reopen"), "proposed"); return; }
     if (hit.hasAttribute("data-act-delete")) { deleteActivity(hit.getAttribute("data-act-delete")); return; }
     if (hit.hasAttribute("data-act-map")) { showActivity(hit.getAttribute("data-act-map")); return; }
+    if (hit.hasAttribute("data-propose")) { e.preventDefault(); proposePlace(hit.getAttribute("data-propose")); return; }
   }
   function onInput(e) {
     if (e.target && e.target.id === "act-search") fillPlaceResults(e.target.value);
@@ -1366,6 +1368,40 @@
     html += "</div>";
     return html;
   }
+  function detailExtra(p) {
+    if (!client) return "";
+    var html = "";
+    if (friendMarks[p.id] && friendMarks[p.id].length) html += friendLine(friendMarks[p.id]);
+    html += '<div class="pop-actions">';
+    if (!session) html += '<button type="button" class="mini" data-open-auth>Sign in to save</button>';
+    else {
+      var st = marks[p.id] || "";
+      html += '<button type="button" class="mini" data-mark="saved" data-id="' + esc(p.id) + '" aria-pressed="' + (st === "saved") + '">Save</button>';
+      html += '<button type="button" class="mini" data-mark="visited" data-id="' + esc(p.id) + '" aria-pressed="' + (st === "visited") + '">Visited</button>';
+      html += '<button type="button" class="mini" data-propose="' + esc(p.id) + '">Add to party</button>';
+    }
+    return html + "</div>";
+  }
+  function proposePlace(id) {
+    var p = api && api.byId && api.byId[id];
+    if (!p) return;
+    if (!session) { openSheet("you"); return; }
+    var mem = myMembership();
+    if (current && mem && mem.status === "joined" && $("act-title")) {
+      draft = { placeId: "", placeName: "" };
+      var t = $("act-title"), la = $("act-lat"), lo = $("act-lon");
+      if (t) t.value = ""; if (la) la.value = ""; if (lo) lo.value = "";
+      pickPlace(p._i);
+      if (api.closeDetail) api.closeDetail();
+      var sec = $("party-sec");
+      if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (t) t.focus({ preventScroll: true });
+      return;
+    }
+    draft = { placeId: p.id, placeName: p.name };
+    flash = { kind: "ok", text: "Open a party and “" + p.name + "” will be linked to its new activity." };
+    openSheet("parties");
+  }
   function tableCell(p) {
     var st = marks[p.id] || "";
     return '<button type="button" class="mini" data-mark="saved" data-id="' + esc(p.id) + '" aria-pressed="' + (st === "saved") + '">Save</button>' +
@@ -1388,6 +1424,7 @@
     onApply: function () { syncFriendLayer(); },
     markerStyle: markerStyle,
     popupExtra: popupExtra,
+    detailExtra: detailExtra,
     tableOn: function () { return !!(session && session.user); },
     tableCell: tableCell
   };
