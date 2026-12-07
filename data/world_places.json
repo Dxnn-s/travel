@@ -1333,6 +1333,47 @@
   "review_reasons": []
  },
  {
+  "id": "cn-lvxing-hangzhou-base-ef91a467",
+  "name": "Lvxing Hangzhou Base (disaster simulation)",
+  "native_name": "侣行杭州基地",
+  "continent": "Asia",
+  "country": "China",
+  "region": "Zhejiang",
+  "city": "Hangzhou",
+  "neighborhood": "Linping (里横山山谷)",
+  "address": "30 Xingfa St, Linping District, Hangzhou, Zhejiang, China",
+  "lat": 30.4124041,
+  "lon": 120.2441508,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim '星发街, 星桥街道, 临平区' — street-level pin (no. 30 not resolved); venue sits in the 里横山 valley",
+  "category": "activity/experience",
+  "subcategory": "immersive disaster-simulation experience",
+  "what_to_do": "Guided simulations of a level-14 typhoon (up to 165 km/h wind), urban flooding in an underground garage and a flash flood (up to 900 t of water). 1.5–3 h; English-guided sessions on selected dates via WhatsApp (lvxinghangzhou.com).",
+  "price": "Single simulations about ¥600; full 5-theme package about ¥5,000 (press, Aug 2026).",
+  "hours": "",
+  "best_time": "Book up to 1 month ahead",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Logged-in pass Dec 7, 2026: operator disastersimulation.china answered \"Hangzhou, China – an immersive emergency simulation experience\". Checked on web: lvxinghangzhou.com, Qunar (address 杭州市临平区星发街30号), 21jingji (Aug 20, 2026).",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DcrSByQMtds/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Lvxing+Hangzhou+Base+30+Xingfa+St%2C+Linping+District%2C+Hangzhou%2C+Zhejiang%2C+China",
+  "tags": [
+   "adventure",
+   "rainy day"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": []
+ },
+ {
   "id": "cn-hangzhou-f35362dc",
   "name": "Hangzhou",
   "native_name": "杭州",
@@ -1411,6 +1452,47 @@
   "review_reasons": [
    "S4: B: not given in reel"
   ]
+ },
+ {
+  "id": "cn-xianqiao-cave-lingshan-scenic-area-fefb5318",
+  "name": "Xianqiao Cave, Lingshan Scenic Area",
+  "native_name": "杭州西湖仙桥洞景区",
+  "continent": "Asia",
+  "country": "China",
+  "region": "Zhejiang",
+  "city": "Hangzhou",
+  "neighborhood": "Lingshan Village, Shuangpu, Xihu District",
+  "address": "185 Lingshan Village, Shuangpu Town, Xihu District, Hangzhou, China",
+  "lat": 30.1173527,
+  "lon": 120.0294097,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '仙桥洞, 双浦镇, 西湖区, 杭州市'",
+  "category": "nature",
+  "subcategory": "cave + misty suspension bridge",
+  "what_to_do": "Cross the 30 m steel suspension bridge 18 m above the valley (mist effects) to reach the cave with a 480 m underground river, skylight and waterfalls.",
+  "price": "Single ticket about ¥49 online / ¥57 on site (Qunar/Ctrip); shuttle ¥30.",
+  "hours": "08:30–18:00, last entry 16:45 (listing)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Logged-in pass Dec 7, 2026: two commenters answered — \"Ling Shan village… cheap to get in ($11)\" and \"Xianqiao Cave Valley in HangZhou\". These agree: Xianqiao Cave is inside the Lingshan scenic area, Lingshan Village (Hangzhou net/Ctrip/Trip.com).",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DZPuQXRsJU8/"
+  ],
+  "source_collection": [
+   "travel"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Xianqiao+Cave%2C+Lingshan+Scenic+Area+185+Lingshan+Village%2C+Shuangpu+Town%2C+Xihu+District%2C+Hangzhou%2C+China",
+  "tags": [
+   "nature",
+   "adventure"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": []
  },
  {
   "id": "cn-west-lake-82b018f2",
@@ -9156,7 +9238,8 @@
   "verification_note": "reel (caption/speech/on-screen text)",
   "open_status": "",
   "sources": [
-   "https://www.instagram.com/reel/DRUXTKVCTW1/"
+   "https://www.instagram.com/reel/DRUXTKVCTW1/",
+   "https://www.instagram.com/p/DQVfr1ajWx7/"
   ],
   "source_collection": [
    "japan",
@@ -9687,7 +9770,8 @@
    "https://www.instagram.com/reel/DQ1CJFLERbe/",
    "https://www.instagram.com/reel/DQnjOZUjZyJ/",
    "https://www.instagram.com/reel/DQVfr1ajWx7/",
-   "https://www.instagram.com/reel/DPYhyZVDUiy/"
+   "https://www.instagram.com/reel/DPYhyZVDUiy/",
+   "https://www.instagram.com/p/DQVfr1ajWx7/"
   ],
   "source_collection": [
    "japan",
@@ -9915,7 +9999,8 @@
   "verification_note": "reel (caption/speech/on-screen text)",
   "open_status": "",
   "sources": [
-   "https://www.instagram.com/reel/DWoPjuODeLz/"
+   "https://www.instagram.com/reel/DWoPjuODeLz/",
+   "https://www.instagram.com/p/DWoPjuODeLz/"
   ],
   "source_collection": [
    "japan",
@@ -9957,7 +10042,8 @@
   "verification_note": "reel (caption/speech/on-screen text)",
   "open_status": "",
   "sources": [
-   "https://www.instagram.com/reel/DWoPjuODeLz/"
+   "https://www.instagram.com/reel/DWoPjuODeLz/",
+   "https://www.instagram.com/p/DWoPjuODeLz/"
   ],
   "source_collection": [
    "japan",
@@ -10090,7 +10176,8 @@
   "verification_note": "reel (caption/speech/on-screen text)",
   "open_status": "",
   "sources": [
-   "https://www.instagram.com/reel/DWlKF6tiXXa/"
+   "https://www.instagram.com/reel/DWlKF6tiXXa/",
+   "https://www.instagram.com/p/DWlKF6tiXXa/"
   ],
   "source_collection": [
    "japan",
@@ -12764,13 +12851,14 @@
   "hours": "Night walk",
   "best_time": "Night",
   "how_to_get_there": "",
-  "tips": "",
+  "tips": "Gigamart exhibition (ギガマート展, 'legal shoplifting' convenience-store experience, 60-second camera-dodging game) ran at Azabudai Hills Gallery Jul 18–Aug 16, 2026 and has ended (azabudai-hills.com).",
   "verification": "verified",
   "verification_note": "reel (caption/speech/on-screen text)",
   "open_status": "",
   "sources": [
    "https://www.instagram.com/reel/DSy5z8qgB8q/",
-   "https://www.instagram.com/reel/DWftwRsRlOM/"
+   "https://www.instagram.com/reel/DWftwRsRlOM/",
+   "https://www.instagram.com/reel/DbCGo8tT4Lf/"
   ],
   "source_collection": [
    "japan",
@@ -14423,6 +14511,47 @@
   ]
  },
  {
+  "id": "tw-sof-taichung-114c2220",
+  "name": "SOF Taichung (Zhiguang Garden Hotel)",
+  "native_name": "植光花園酒店",
+  "continent": "Asia",
+  "country": "Taiwan",
+  "region": "Taichung",
+  "city": "Taichung",
+  "neighborhood": "Central District",
+  "address": "52 Guangfu Rd, Central District, Taichung City 400, Taiwan",
+  "lat": 24.14195,
+  "lon": 120.683417,
+  "geo_confidence": "high",
+  "geo_match": "coordinates from place listing",
+  "category": "hotel",
+  "subcategory": "brutalist-style design hotel",
+  "what_to_do": "Concrete 'brutalist' design hotel — the reel's 'hotel in Taiwan that matches your personality'. Booked via Klook.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Logged-in pass Dec 7, 2026: a commenter answered \"Name of the hotel: 植光花園酒店 - SOF Hotel | @sof.hotel\". Address from sofhotel.com.tw and Taiwan Tourism Administration lodging registry.",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOGX7-UkxOd/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=SOF+Taichung+52+Guangfu+Rd%2C+Central+District%2C+Taichung+City+400%2C+Taiwan",
+  "tags": [
+   "design",
+   "stay"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "tw-taichung-commercial-building-former-cais-3463169f",
   "name": "Taichung Commercial Building — former Caishen dept store floors (abandoned mall)",
   "native_name": "台中商業大樓 (原財神百貨)",
@@ -14795,6 +14924,47 @@
    "road trip"
   ],
   "added_date": "2026-11-28",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "at-dolomitenhutte-adlerhorst-glass-room-d9174099",
+  "name": "Dolomitenhütte – Adlerhorst glass room",
+  "native_name": "Adlerhorst, Dolomitenhütte",
+  "continent": "Europe",
+  "country": "Austria",
+  "region": "East Tyrol (Tyrol)",
+  "city": "Amlach (near Lienz)",
+  "neighborhood": "",
+  "address": "Dolomitenhütte 1, 9908 Amlach, Austria",
+  "lat": 46.789777,
+  "lon": 12.783576,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Dolomitenhütte 1, 9908 Amlach, Austria': Dolomitenhütte, 1, Dolomitenhütte, Amlach, Bezirk Lienz, Tyrol, 9908, Austria",
+  "category": "hotel",
+  "subcategory": "mountain lodge with glass-walled room",
+  "what_to_do": "Stay in the Adlerhorst room (D2) with two floor-to-ceiling glass walls over the Lienz Dolomites — the reel's 'hotel room that has a 2 year wait list'.",
+  "price": "About €110 per person per night incl. breakfast (Daily Mail/Patrician).",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "There is no literal 2-year wait list: bookings for the next year open each Dec 1 at 8:00 and the glass rooms sell out fast (dolomitenresort.at FAQ).",
+  "verification": "likely",
+  "verification_note": "Logged-in pass Dec 7, 2026: post location tag 'Austrian Alps'; commenters asked 'name of hotel?' with no answer. Identified from the on-screen text ('2 year wait list'), which matches coverage of the Adlerhorst glass room (Daily Mail, moz.de). Not stated by the creator.",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DPOMRi1iMNE/"
+  ],
+  "source_collection": [
+   "travel"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Dolomitenh%C3%BCtte+%E2%80%93+Adlerhorst+glass+room+Dolomitenh%C3%BCtte+1%2C+9908+Amlach%2C+Austria",
+  "tags": [
+   "stay",
+   "views"
+  ],
+  "added_date": "2026-12-07",
   "km_from_home": null,
   "needs_review": false,
   "review_reasons": []
@@ -15729,6 +15899,47 @@
   "review_reasons": []
  },
  {
+  "id": "it-dolomites-e74eccd7",
+  "name": "Dolomites",
+  "native_name": "Dolomiti",
+  "continent": "Europe",
+  "country": "Italy",
+  "region": "Veneto / Trentino-Alto Adige / Friuli",
+  "city": "",
+  "neighborhood": "",
+  "address": "",
+  "lat": null,
+  "lon": null,
+  "geo_confidence": "none",
+  "geo_match": "region/area — no single pin",
+  "category": "region/area",
+  "subcategory": "UNESCO mountain region",
+  "what_to_do": "Mountain scenery across nine UNESCO-listed massifs (e.g. Lago di Braies, Tre Cime, Seceda).",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Logged-in pass Dec 7, 2026: post location tag 'Dolomites, Italy'; slides not read, no specific spot named. Region verified via UNESCO (whc.unesco.org/list/1237).",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/p/DQYXv3Ljsry/"
+  ],
+  "source_collection": [
+   "japan"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Dolomites+Dolomiti+Italy",
+  "tags": [
+   "nature",
+   "hiking"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "nl-amsterdam-dance-event-32da3be3",
   "name": "Amsterdam Dance Event (ADE)",
   "native_name": "",
@@ -16605,6 +16816,47 @@
    "night"
   ],
   "added_date": "2026-11-28",
+  "km_from_home": 3103,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "us-anime-impulse-orange-county-3d48752e",
+  "name": "Anime Impulse Orange County (Anaheim Convention Center)",
+  "native_name": "",
+  "continent": "North America",
+  "country": "United States",
+  "region": "California",
+  "city": "Anaheim",
+  "neighborhood": "",
+  "address": "800 W Katella Ave, Anaheim, CA 92802",
+  "lat": 33.800584,
+  "lon": -117.920805,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '800 W Katella Ave, Anaheim, CA 92802': Anaheim Convention Center, 800, West Katella Avenue, Neff, Anaheim, Orange County, California, 92802, United States",
+  "category": "event",
+  "subcategory": "anime convention (recurring)",
+  "what_to_do": "Anime/cosplay convention with DanceRush Stardom tournament, artist alley and vendors; paired with K-PLAY! FEST and Collectors Expo.",
+  "price": "",
+  "hours": "",
+  "best_time": "2026 edition: Aug 22–23, 2026 (past as of Dec 2026); check animeimpulse.com for the next one",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Caption names Anime Impulse Orange County and the DanceRush tournament 22.08.26. Venue from animeimpulse.com, Impulse Universe vendor manual and City of Anaheim calendar.",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DcYEfceStjq/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Anime+Impulse+Orange+County+800+W+Katella+Ave%2C+Anaheim%2C+CA+92802",
+  "tags": [
+   "anime",
+   "event"
+  ],
+  "added_date": "2026-12-07",
   "km_from_home": 3103,
   "needs_review": false,
   "review_reasons": []
@@ -18889,7 +19141,7 @@
    "date idea"
   ],
   "added_date": "2026-12-07",
-  "km_from_home": null,
+  "km_from_home": 2,
   "needs_review": true,
   "review_reasons": []
  },
