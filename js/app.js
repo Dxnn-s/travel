@@ -87,7 +87,7 @@
   function init() {
     var countries = uniq(ALL.map(function (p) { return p.country; }));
     var dates = ALL.map(function (p) { return p.added_date || ""; }).sort();
-    $("lede").textContent = ALL.length + " places in " + countries.length + " countries from saved travel, nature, Chicago, urbex, Asia and cooking reels. " +
+    $("lede").textContent = ALL.length + " places in " + countries.length + " countries from saved travel, nature, Chicago, urbex, Asia, cooking and Fun reels. " +
       ALL.filter(pinned).length + " have a map pin; the rest are in the table with a Google Maps search link.";
     $("foot").innerHTML = "Data updated " + esc(dates[dates.length - 1] || "—") + ". Map tiles and data © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> contributors.";
 

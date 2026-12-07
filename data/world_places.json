@@ -28,7 +28,8 @@
    "https://www.instagram.com/reel/DfXHsuKxI_w/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mount+Kilimanjaro+Tanzania",
   "tags": [
@@ -69,7 +70,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Jikepulin+Ski+Resort+%E5%90%89%E5%85%8B%E6%99%AE%E6%9E%97%E5%9B%BD%E9%99%85%E6%BB%91%E9%9B%AA%E5%9C%BA+Altay+%28Hemu%29+China",
   "tags": [
@@ -537,7 +539,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mangshan+whitewater+rafting+%E8%8E%BD%E5%B1%B1+Chenzhou+China",
   "tags": [
@@ -1045,7 +1048,7 @@
   "price": "Commenters did not quote a ticket; recent listings have been around ¥100 — confirm current admission.",
   "hours": "Recent listings: about 8:30am–9:00pm. Confirm before you go.",
   "best_time": "Plum blossoms: late January through mid-to-late February. The reel shows rain and fog, which is common in the viewing season.",
-  "how_to_get_there": "Commenters: about 4 hours from Shanghai or Wuhan. High-speed rail to Shangrao, then a shuttle or car to Gexianshan Town / the resort.",
+  "how_to_get_there": "Commenters: about 4 hours from Shanghai or Wuhan. High-speed rail to Shangrao, then a shuttle or car to Gexianshan Town / the resort. | About 4 hours from Shanghai or Wuhan (commenters). High-speed rail to Shangrao, then a shuttle or car.",
   "tips": "The saved reel appears to be a repost of a Chinese video (a comment called out missing credit). Identity comes from three commenters, not the uploader.",
   "verification": "likely",
   "verification_note": "Logged-in comment-thread pass 28 Nov 2026 (America/New_York): three commenters independently named 葛仙村 / Gexian Village, Shangrao, Jiangxi. The pink-trees-over-water scene matches published photos of the resort. Creator did not confirm.",
@@ -1066,7 +1069,8 @@
   "km_from_home": null,
   "needs_review": true,
   "review_reasons": [
-   "Identity likely — named by three commenters, not the creator; clip appears to be a repost. Confirm the exact pavilion/path if you go."
+   "Identity likely — named by three commenters, not the creator; clip appears to be a repost. Confirm the exact pavilion/path if you go.",
+   "Identity likely — Identity likely — three commenters named 葛仙村 / Gexian Village, Shangrao, Jiangxi; creator did not confirm. Clip appears to be a repost."
   ]
  },
  {
@@ -1098,7 +1102,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Chimelong+Paradise+%E9%95%BF%E9%9A%86%E6%AC%A2%E4%B9%90%E4%B8%96%E7%95%8C+Guangzhou+China",
   "tags": [
@@ -1817,7 +1822,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mount+Huashan+Plank+Walk+in+the+Sky+%E5%8D%8E%E5%B1%B1%E9%95%BF%E7%A9%BA%E6%A0%88%E9%81%93+Huayin+China",
   "tags": [
@@ -1858,7 +1864,8 @@
    "https://www.instagram.com/reel/DSc9litiWe9/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Qinghai%E2%80%93Tibet+Railway+%E9%9D%92%E8%97%8F%E9%93%81%E8%B7%AF+Lhasa+China",
   "tags": [
@@ -1901,7 +1908,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Tiger+Leaping+Gorge+%E8%99%8E%E8%B7%B3%E5%B3%A1+Lijiang%2FShangri-La+China",
   "tags": [
@@ -1986,7 +1994,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Devil+Swing+at+Longwantan+%E9%BE%99%E6%BD%AD%E5%B3%A1%2F%E9%BE%99%E6%B9%BE%E6%BD%AD+Luoyang+%28Luanchuan%29+China",
   "tags": [
@@ -2252,7 +2261,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Space+Spa+SPACE+%E7%A9%BA%E9%97%B4+Shanghai+China",
   "tags": [],
@@ -2761,6 +2771,49 @@
   ]
  },
  {
+  "id": "cn-ins-land-c6ec5b2d",
+  "name": "INS Land (INS新乐园)",
+  "native_name": "INS新乐园",
+  "continent": "Asia",
+  "country": "China",
+  "region": "Shanghai",
+  "city": "Shanghai",
+  "neighborhood": "Fuxing Park",
+  "address": "109 Yandang Road, Huangpu District, Shanghai (inside Fuxing Park)",
+  "lat": 31.219791,
+  "lon": 121.465703,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '109 Yandang Road, Huangpu District, Shanghai': Ins Land, 109, Yandang Road, Ruijinerlu Subdistrict, Shanghai, Huangpu District, Shanghai, 200020, China",
+  "category": "nightlife",
+  "subcategory": "multi-floor club complex",
+  "what_to_do": "Club-hop across seven floors of different venues in one building at Fuxing Park.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DXhXX2ME7Vj/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=INS+Land+109+Yandang+Road%2C+Huangpu+District%2C+Shanghai+%28inside+Fuxing+Park%29",
+  "tags": [
+   "night",
+   "underground music"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — confirm in reel/comments"
+  ]
+ },
+ {
   "id": "cn-lawson-at-fuxing-park-1a4e57d5",
   "name": "Lawson at Fuxing Park (next to INS Wonderland)",
   "native_name": "罗森 复兴公园 (INS新乐园旁)",
@@ -2790,7 +2843,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Lawson+at+Fuxing+Park+%E7%BD%97%E6%A3%AE+%E5%A4%8D%E5%85%B4%E5%85%AC%E5%9B%AD+Shanghai+China",
   "tags": [
@@ -3510,6 +3564,46 @@
   ]
  },
  {
+  "id": "cn-wangxian-valley-ab82f31c",
+  "name": "Wangxian Valley",
+  "native_name": "望仙谷",
+  "continent": "Asia",
+  "country": "China",
+  "region": "Jiangxi",
+  "city": "Shangrao",
+  "neighborhood": "",
+  "address": "",
+  "lat": 28.869615,
+  "lon": 118.354015,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '望仙谷 上饶': 尨绕溪, Changshan County, Quzhou, Zhejiang, China",
+  "category": "culture",
+  "subcategory": "cliff village scenic area",
+  "what_to_do": "Cliffside village built into a gorge; stay for the night lights.",
+  "price": "¥140 adult (¥70 student)",
+  "hours": "09:30–23:00 (last entry 21:00)",
+  "best_time": "Evening for the lights",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DO0Lpx3Esit/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Wangxian+Valley+%E6%9C%9B%E4%BB%99%E8%B0%B7+Shangrao+China",
+  "tags": [
+   "night"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "cn-kumtag-desert-sandboarding-7e859ace",
   "name": "Kumtag Desert sandboarding",
   "native_name": "库木塔格沙漠",
@@ -3538,7 +3632,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kumtag+Desert+sandboarding+%E5%BA%93%E6%9C%A8%E5%A1%94%E6%A0%BC%E6%B2%99%E6%BC%A0+Shanshan+China",
   "tags": [
@@ -3661,7 +3756,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shenzhen+Qianhai+Huafa+Ice+%26+Snow+World+666+Binjiang+Avenue%2C+Shajing+Subdistrict%2C+Bao%27an+District%2C+Shenzhen",
   "tags": [
@@ -3703,7 +3799,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Xingmei+E-sports+Hotel+5F%2C+11+Fenghuang+Road%2C+Huangbei+Subdistrict%2C+Luohu+District%2C+Shenzhen",
   "tags": [],
@@ -4030,7 +4127,8 @@
    "https://www.instagram.com/reel/DUS4a_AkuRY/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Glass+skywalk+at+Baoquan+Cliff+%E5%AE%9D%E6%B3%89+Xinxiang+China",
   "tags": [
@@ -4239,7 +4337,8 @@
    "https://www.instagram.com/reel/DRZ0mXIj7_6/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Victoria+Peak+secret+viewpoint+%E5%A4%AA%E5%B9%B3%E5%B1%B1+Hong+Kong+Hong+Kong",
   "tags": [
@@ -4283,7 +4382,8 @@
    "https://www.instagram.com/reel/DRj1sTaE4Z8/"
   ],
   "source_collection": [
-   "japan"
+   "japan",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Wibu+Sepulang+Kerja+Bandung+Indonesia",
   "tags": [
@@ -4512,6 +4612,46 @@
   "review_reasons": []
  },
  {
+  "id": "jp-saiko-iyashi-no-sato-nenba-4ecffede",
+  "name": "Saiko Iyashi no Sato Nenba",
+  "native_name": "西湖いやしの里根場",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Yamanashi",
+  "city": "Fujikawaguchiko",
+  "neighborhood": "",
+  "address": "",
+  "lat": 35.505231,
+  "lon": 138.661518,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '西湖いやしの里根場': Iyashi no Sato Ancient Japanese Village, 河口湖上九一色線, Saikonishi, Fujikawaguchiko, Minamitsuru County, Yamanashi Prefecture, 401-0392, Japan",
+  "category": "culture",
+  "subcategory": "thatched-roof village",
+  "what_to_do": "Restored thatched-roof village by Lake Saiko with Mt Fuji views, crafts and kimono rental.",
+  "price": "¥500 adults",
+  "hours": "09:30–16:30 in winter (last entry 16:00)",
+  "best_time": "November for foliage and clearer Fuji",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DO3VNmWiM7u/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Saiko+Iyashi+no+Sato+Nenba+%E8%A5%BF%E6%B9%96%E3%81%84%E3%82%84%E3%81%97%E3%81%AE%E9%87%8C%E6%A0%B9%E5%A0%B4+Fujikawaguchiko+Japan",
+  "tags": [
+   "budget"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "jp-sky-asagiri-paragliding-school-7cd2bce2",
   "name": "Sky Asagiri Paragliding School",
   "native_name": "スカイ朝霧",
@@ -4541,7 +4681,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Sky+Asagiri+Paragliding+School+%E3%82%B9%E3%82%AB%E3%82%A4%E6%9C%9D%E9%9C%A7+Fujinomiya%2C+Shizuoka+Japan",
   "tags": [],
@@ -4584,7 +4725,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=HKS+headquarters+Fujinomiya%2C+Shizuoka+Japan",
   "tags": [],
@@ -4627,7 +4769,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Enoshima+Island+%E6%B1%9F%E3%81%AE%E5%B3%B6+Fujisawa%2C+Kanagawa+Japan",
   "tags": [],
@@ -4666,7 +4809,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Fuji-Q+Highland+%E5%AF%8C%E5%A3%AB%E6%80%A5%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89+Fujiyoshida%2C+Yamanashi+Japan",
   "tags": [],
@@ -4707,7 +4851,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Arakurayama+Sengen+Park+%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92+Fujiyoshida%2C+Yamanashi+Japan",
   "tags": [],
@@ -4746,7 +4891,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Gifu+%E5%B2%90%E9%98%9C+Japan",
   "tags": [],
@@ -4826,7 +4972,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Lake+Ashi+%E8%8A%A6%E3%83%8E%E6%B9%96+Hakone+Japan",
   "tags": [],
@@ -4867,7 +5014,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Hakone+Shrine+%E7%AE%B1%E6%A0%B9%E7%A5%9E%E7%A4%BE+Japan",
   "tags": [],
@@ -4908,7 +5056,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Owakudani+%E5%A4%A7%E6%B6%8C%E8%B0%B7+Hakone+Japan",
   "tags": [],
@@ -4990,7 +5139,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Itsukushima+%E5%8E%B3%E5%B3%B6+Hatsukaichi%2C+Hiroshima+Japan",
   "tags": [],
@@ -5071,7 +5221,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shukkeien+Garden+%E7%B8%AE%E6%99%AF%E5%9C%92+Hiroshima+Japan",
   "tags": [],
@@ -5112,7 +5263,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Atomic+Bomb+Dome+%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0+Hiroshima+Japan",
   "tags": [],
@@ -5153,7 +5305,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Hiroshima+Castle+%E5%BA%83%E5%B3%B6%E5%9F%8E+Japan",
   "tags": [],
@@ -5199,6 +5352,47 @@
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Hitachi+Seaside+Park+%E5%9B%BD%E5%96%B6%E3%81%B2%E3%81%9F%E3%81%A1%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92+Hitachinaka%2C+Ibaraki+Japan",
   "tags": [],
   "added_date": "2026-11-18",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-ikoma-sanjo-amusement-park-713cf0fc",
+  "name": "Ikoma Sanjo Amusement Park",
+  "native_name": "生駒山上遊園地",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Nara",
+  "city": "Ikoma",
+  "neighborhood": "",
+  "address": "",
+  "lat": 34.679133,
+  "lon": 135.679096,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '生駒山上遊園地': Ikoma Sanjo Amusement Park, 信貴生駒スカイライン, Ikoma, Nara Prefecture, 630-0247, Japan",
+  "category": "activity/experience",
+  "subcategory": "amusement park",
+  "what_to_do": "Retro mountaintop amusement park; sunset and night view over Osaka.",
+  "price": "",
+  "hours": "",
+  "best_time": "Sunset into night",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DMVEGBqy-t9/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Ikoma+Sanjo+Amusement+Park+%E7%94%9F%E9%A7%92%E5%B1%B1%E4%B8%8A%E9%81%8A%E5%9C%92%E5%9C%B0+Japan",
+  "tags": [
+   "night",
+   "sunset"
+  ],
+  "added_date": "2026-12-07",
   "km_from_home": null,
   "needs_review": false,
   "review_reasons": []
@@ -5360,7 +5554,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kanazawa+%E9%87%91%E6%B2%A2+Ishikawa+Japan",
   "tags": [],
@@ -5416,6 +5611,46 @@
   ]
  },
  {
+  "id": "jp-kiichi-seiniku-7870e48f",
+  "name": "Kiichi Seiniku (yakiniku)",
+  "native_name": "",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Kadoma",
+  "neighborhood": "",
+  "address": "",
+  "lat": 34.739496,
+  "lon": 135.586911,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Kadoma, Osaka': Kadoma, Osaka Prefecture, Japan",
+  "category": "food",
+  "subcategory": "yakiniku",
+  "what_to_do": "Wagyu steak that 'stretches like an accordion'.",
+  "price": "",
+  "hours": "16:00–22:00, closed Mon (listing; branch unclear)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Kiichi+Seiniku+Kadoma+Japan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — confirm in reel/comments"
+  ]
+ },
+ {
   "id": "jp-kagawa-95627478",
   "name": "Kagawa",
   "native_name": "香川",
@@ -5445,7 +5680,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kagawa+%E9%A6%99%E5%B7%9D+Japan",
   "tags": [],
@@ -5522,7 +5758,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Hakone+%E7%AE%B1%E6%A0%B9+Kanagawa+Japan",
   "tags": [],
@@ -5565,7 +5802,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kamakura+%E9%8E%8C%E5%80%89+Kanagawa+Japan",
   "tags": [],
@@ -5606,7 +5844,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kanagawa+%E7%A5%9E%E5%A5%88%E5%B7%9D+Japan",
   "tags": [],
@@ -5647,7 +5886,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kenrokuen+Garden+%E5%85%BC%E5%85%AD%E5%9C%92+Kanazawa%2C+Ishikawa+Japan",
   "tags": [],
@@ -5733,7 +5973,8 @@
    "https://www.instagram.com/reel/DNmRhaxS91V/"
   ],
   "source_collection": [
-   "japan"
+   "japan",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Wood+Works+Kawagoe+Kawagoe%2C+Saitama+Japan",
   "tags": [
@@ -5951,7 +6192,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Arashiyama+Bamboo+Forest+%E5%B5%90%E5%B1%B1%E7%AB%B9%E6%9E%97+Kyoto+Japan",
   "tags": [],
@@ -5993,7 +6235,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Togetsukyo+Bridge+%E6%B8%A1%E6%9C%88%E6%A9%8B+Kyoto+Japan",
   "tags": [],
@@ -6076,7 +6319,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Fushimi+Inari+Taisha+%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE+Kyoto+Japan",
   "tags": [],
@@ -6117,7 +6361,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kinkaku-ji+%E9%87%91%E9%96%A3%E5%AF%BA+Kyoto+Japan",
   "tags": [],
@@ -6158,7 +6403,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera+%E6%B8%85%E6%B0%B4%E5%AF%BA+Kyoto+Japan",
   "tags": [],
@@ -6238,7 +6484,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ryoan-ji+%E9%BE%8D%E5%AE%89%E5%AF%BA+Kyoto+Japan",
   "tags": [],
@@ -6277,7 +6524,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kamikochi+%E4%B8%8A%E9%AB%98%E5%9C%B0+Matsumoto%2C+Nagano+Japan",
   "tags": [],
@@ -6443,7 +6691,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Miyazaki+%E5%AE%AE%E5%B4%8E+Japan",
   "tags": [],
@@ -6482,7 +6731,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Okinawa+Churaumi+Aquarium+%E6%B2%96%E7%B8%84%E7%BE%8E%E3%82%89%E6%B5%B7%E6%B0%B4%E6%97%8F%E9%A4%A8+Motobu%2C+Okinawa+Japan",
   "tags": [],
@@ -6564,7 +6814,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Nagano+%E9%95%B7%E9%87%8E+Japan",
   "tags": [],
@@ -6605,7 +6856,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Hakuba+%E7%99%BD%E9%A6%AC+Nagano+Japan",
   "tags": [
@@ -6649,7 +6901,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Nozawa+Onsen+%E9%87%8E%E6%B2%A2%E6%B8%A9%E6%B3%89+Nagano+Japan",
   "tags": [
@@ -6663,6 +6916,44 @@
    "S4: B: not given in reel",
    "Not geocoded — no reliable map pin; use the Maps search link"
   ]
+ },
+ {
+  "id": "jp-villa-voix-aono-iori-29842835",
+  "name": "VILLA VOIX Aono-iori",
+  "native_name": "ヴィラ ヴォワ 碧ノ庵",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Niigata",
+  "city": "Nagaoka",
+  "neighborhood": "Teradomari",
+  "address": "9773-21 Teradomari-Uedamachi, Nagaoka, Niigata 940-2502",
+  "lat": 37.647017,
+  "lon": 138.766566,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim '寺泊上田町 長岡市 新潟': 寺泊上田町, Nagaoka, Niigata Prefecture, 940-2599, Japan",
+  "category": "hotel",
+  "subcategory": "private group villa",
+  "what_to_do": "Private villa for groups (sauna, jacuzzi), 3-minute walk to Teradomari Fish Market Street and the beach.",
+  "price": "",
+  "hours": "Check-in 15:00 / out 10:00",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DMQRapzT3s_/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=VILLA+VOIX+Aono-iori+9773-21+Teradomari-Uedamachi%2C+Nagaoka%2C+Niigata+940-2502",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
  },
  {
   "id": "jp-torikizoku-sakae-sumiyoshi-be613ce4",
@@ -6738,7 +7029,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kokusai-dori+%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A+Naha%2C+Okinawa+Japan",
   "tags": [],
@@ -6779,7 +7071,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shuri+Castle+%E9%A6%96%E9%87%8C%E5%9F%8E+Naha%2C+Okinawa+Japan",
   "tags": [],
@@ -6820,7 +7113,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Nara+Park+%E5%A5%88%E8%89%AF%E5%85%AC%E5%9C%92+Japan",
   "tags": [],
@@ -6859,7 +7153,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kofuku-ji+%E8%88%88%E7%A6%8F%E5%AF%BA+Nara+Japan",
   "tags": [],
@@ -6900,7 +7195,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Todai-ji+%E6%9D%B1%E5%A4%A7%E5%AF%BA+Nara+Japan",
   "tags": [],
@@ -6941,7 +7237,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kouri+Island+%E5%8F%A4%E5%AE%87%E5%88%A9%E5%B3%B6+Okinawa+Japan",
   "tags": [],
@@ -6982,7 +7279,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Okinawa+%E6%B2%96%E7%B8%84+Japan",
   "tags": [],
@@ -7021,7 +7319,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Round1+Stadium+%2C+Osaka+%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3+%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0+Japan",
   "tags": [
@@ -7069,7 +7368,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Surugaya+Nipponbashi+%E9%A7%BF%E6%B2%B3%E5%B1%8B+%E6%97%A5%E6%9C%AC%E6%A9%8B+Osaka+Japan",
   "tags": [
@@ -7112,7 +7412,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Osaka+%E5%A4%A7%E9%98%AA+Japan",
   "tags": [],
@@ -7121,6 +7422,163 @@
   "needs_review": true,
   "review_reasons": [
    "S4: B: not given in reel"
+  ]
+ },
+ {
+  "id": "jp-amato-maeda-00f9872f",
+  "name": "Amato Maeda (Namba Walk)",
+  "native_name": "",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "Namba",
+  "address": "Namba Walk 3rd Avenue, Chuo-ku, Osaka",
+  "lat": 34.667071,
+  "lon": 135.502308,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Namba Walk, Osaka': Namba walk, Nanba 1-chōme, Chūō Ward, Osaka, Osaka Prefecture, 542-0076, Japan",
+  "category": "food",
+  "subcategory": "dango",
+  "what_to_do": "Sweet-salty chewy mitarashi dango.",
+  "price": "",
+  "hours": "10:00–22:00",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Amato+Maeda+Namba+Walk+3rd+Avenue%2C+Chuo-ku%2C+Osaka",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-crepe-amanojaku-af2dd4ba",
+  "name": "Crepe Amanojaku",
+  "native_name": "あまのじゃく",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "Ogimachi / Tenjinbashi",
+  "address": "4-5-2 Tenjinbashi, Kita-ku, Osaka",
+  "lat": 34.713567,
+  "lon": 135.511168,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '4-5-2 Tenjinbashi, Kita-ku, Osaka': Osaka City Road Tenjinbashi Tennoji Line, Tenjinbashi 7-chōme, Kita Ward, Osaka, Osaka Prefecture, 531-0041, Japan",
+  "category": "food",
+  "subcategory": "crepes",
+  "what_to_do": "Custard brûlée on chewy crepe dough.",
+  "price": "",
+  "hours": "12:00–19:00 (Tabelog)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Crepe+Amanojaku+4-5-2+Tenjinbashi%2C+Kita-ku%2C+Osaka",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-dekasan-91cc0e65",
+  "name": "Dekasan",
+  "native_name": "",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "",
+  "address": "3-5-17 Kawaramachi, Chuo-ku, Osaka",
+  "lat": 34.686057,
+  "lon": 135.501752,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Kawaramachi, Chuo-ku, Osaka': Kawaramachi 3-chōme, Chūō Ward, Osaka, Osaka Prefecture, Japan",
+  "category": "food",
+  "subcategory": "egg sandwich",
+  "what_to_do": "Giant tamago sando with meringue and brushed yolk.",
+  "price": "",
+  "hours": "11:00–18:00",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Dekasan+3-5-17+Kawaramachi%2C+Chuo-ku%2C+Osaka",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-izakaya-tsukito-ff1eb253",
+  "name": "Izakaya Tsukito",
+  "native_name": "居酒屋 月盗",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "",
+  "address": "",
+  "lat": null,
+  "lon": null,
+  "geo_confidence": "none",
+  "geo_match": "",
+  "category": "food",
+  "subcategory": "izakaya (lunch set)",
+  "what_to_do": "Lunch-only ¥1,000 tamagoyaki set with runny orange yolk.",
+  "price": "¥1,000 lunch set",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Izakaya+Tsukito+%E5%B1%85%E9%85%92%E5%B1%8B+%E6%9C%88%E7%9B%97+Osaka+Japan",
+  "tags": [
+   "budget"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — confirm in reel/comments",
+   "Not geocoded — no reliable map pin; use the Maps search link"
   ]
  },
  {
@@ -7166,8 +7624,161 @@
    "S2: Coordinates are for Hozenji Yokocho (the alley), not a unique OSM restaurant pin",
    "S3: Several commenters put the burger at ¥5,000 / ¥6,500, far above the video's cheap price — verify before visiting",
    "Burger hours are limited — easy to miss",
-   "The KITAN comment thread only partly loaded in the 18 Nov 2026 pass"
+   "The KITAN comment thread only partly loaded in the 18 Nov 2026 pass",
+   "Identity likely — confirm in reel/comments"
   ]
+ },
+ {
+  "id": "jp-mugi-to-mensuke-79016871",
+  "name": "Mugi to Mensuke",
+  "native_name": "麦と麺助",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "Nakatsu",
+  "address": "3-4-12 Toyosaki, Kita-ku, Osaka",
+  "lat": 34.710599,
+  "lon": 135.501384,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim '3-4-12 Toyosaki, Kita-ku, Osaka': Toyosaki 2-chōme, Kita Ward, Osaka, Osaka Prefecture, Japan",
+  "category": "food",
+  "subcategory": "ramen",
+  "what_to_do": "Special shoyu ramen — 'if you eat one ramen in Osaka'.",
+  "price": "",
+  "hours": "Mon, Wed–Fri 11:00–15:30; weekends 11:00–16:00; closed Tue (Tabelog)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Mugi+to+Mensuke+3-4-12+Toyosaki%2C+Kita-ku%2C+Osaka",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-saryo-tsujiri-96e97f22",
+  "name": "Saryo Tsujiri (Daimaru Shinsaibashi)",
+  "native_name": "茶寮都路里 大丸心斎橋店",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "Shinsaibashi",
+  "address": "Daimaru Shinsaibashi 8F, 1-7-1 Shinsaibashisuji, Chuo-ku, Osaka",
+  "lat": 34.673257,
+  "lon": 135.500957,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Daimaru Shinsaibashi, Osaka': Daimaru Shinsaibashi Store Main, 20, Shinsaibashisuji 1-chōme, Chūō Ward, Osaka, Osaka Prefecture, 542-8501, Japan",
+  "category": "food",
+  "subcategory": "matcha sweets",
+  "what_to_do": "Matcha parfait; Osaka-only menu.",
+  "price": "",
+  "hours": "10:00–20:00",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Saryo+Tsujiri+Daimaru+Shinsaibashi+8F%2C+1-7-1+Shinsaibashisuji%2C+Chuo-ku%2C+Osaka",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-shanghai-cuisine-rontan-dcaacf0e",
+  "name": "Shanghai cuisine RONTAN (弄堂)",
+  "native_name": "弄堂",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "",
+  "address": "",
+  "lat": 34.697081,
+  "lon": 135.514365,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'RONTAN Osaka': 弄堂, 河内町筋, Higashitenma 1-chōme, Kita Ward, Osaka, Osaka Prefecture, 530-0044, Japan",
+  "category": "food",
+  "subcategory": "Shanghai grilled soup dumplings",
+  "what_to_do": "Grilled xiaolongbao that burst like water balloons.",
+  "price": "",
+  "hours": "11:00–22:00, closed Wed (official site)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Shanghai+cuisine+RONTAN+%E5%BC%84%E5%A0%82+Osaka+Japan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-sumibi-yakitori-kamojin-78ca36f9",
+  "name": "Sumibi Yakitori Kamojin",
+  "native_name": "炭火焼鳥 鴨陣",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Osaka",
+  "city": "Osaka",
+  "neighborhood": "Nippombashi",
+  "address": "",
+  "lat": 34.666718,
+  "lon": 135.506181,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Nippombashi, Osaka': Nippombashi, Sakai Suji Street, Nipponbashi 1, Chūō Ward, Osaka, Osaka Prefecture, 542-0073, Japan",
+  "category": "food",
+  "subcategory": "duck yakitori",
+  "what_to_do": "Duck yakitori; get the crispy duck skin.",
+  "price": "",
+  "hours": "17:00–02:00 (Tabelog)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DHyFMAZy3fV/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Sumibi+Yakitori+Kamojin+%E7%82%AD%E7%81%AB%E7%84%BC%E9%B3%A5+%E9%B4%A8%E9%99%A3+Osaka+Japan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
  },
  {
   "id": "jp-glico-museum-4b26b1fc",
@@ -7333,7 +7944,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E3%83%BB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3+Osaka+Japan",
   "tags": [],
@@ -7374,7 +7986,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Dotonbori+%E9%81%93%E9%A0%93%E5%A0%80+Osaka+Japan",
   "tags": [],
@@ -7413,7 +8026,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Osaka+Bay+Area+Japan",
   "tags": [],
@@ -7456,7 +8070,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Umeda+%E6%A2%85%E7%94%B0+Osaka+Japan",
   "tags": [],
@@ -7798,7 +8413,8 @@
    "https://www.instagram.com/reel/DNmRhaxS91V/"
   ],
   "source_collection": [
-   "japan"
+   "japan",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kawagoe+%E5%B7%9D%E8%B6%8A+Saitama+Japan",
   "tags": [],
@@ -7963,7 +8579,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Maruichi+Mizuno+Tea+Farm+%E4%B8%B8%E4%B8%80%E6%B0%B4%E9%87%8E%E8%A3%BD%E8%8C%B6+TEA+TERRACE+Shizuoka+Japan",
   "tags": [],
@@ -8046,7 +8663,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Kunozan+Toshogu+Shrine+%E4%B9%85%E8%83%BD%E5%B1%B1%E6%9D%B1%E7%85%A7%E5%AE%AE+Shizuoka+Japan",
   "tags": [],
@@ -8085,11 +8703,50 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Nihondaira+%E6%97%A5%E6%9C%AC%E5%B9%B3+Shizuoka+Japan",
   "tags": [],
   "added_date": "2026-11-18",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "jp-takasumi-shrine-4c7b27ab",
+  "name": "Takasumi Shrine",
+  "native_name": "高住神社",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Fukuoka",
+  "city": "Soeda",
+  "neighborhood": "",
+  "address": "Hikosan, Soeda-machi, Tagawa-gun, Fukuoka 824-0721",
+  "lat": 33.50022,
+  "lon": 130.869208,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Hikosan, Soeda-machi, Tagawa-gun, Fukuoka 824-0721': Hikosan, JR Hitahikosan Line BRT, Soeda, Tagawa County, Fukuoka Prefecture, Japan",
+  "category": "culture",
+  "subcategory": "shrine",
+  "what_to_do": "Mossy mountain shrine on Mt Hiko, misty 'Demon Slayer' atmosphere.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOI6pUVkzkE/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Takasumi+Shrine+Hikosan%2C+Soeda-machi%2C+Tagawa-gun%2C+Fukuoka+824-0721",
+  "tags": [],
+  "added_date": "2026-12-07",
   "km_from_home": null,
   "needs_review": false,
   "review_reasons": []
@@ -8286,7 +8943,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Nikko+%E6%97%A5%E5%85%89+Tochigi+Japan",
   "tags": [],
@@ -8327,7 +8985,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Daikoku+Tour+Tokyo+Japan",
   "tags": [
@@ -8501,7 +9160,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Aoi+Building+2-5-8+Sarugakucho%2C+Chiyoda+City%2C+Tokyo+101-0064",
   "tags": [
@@ -8590,7 +9250,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Cafe+L+1-5+Sarugakucho%2C+Chiyoda+City%2C+Tokyo+101-0064",
   "tags": [],
@@ -8631,7 +9292,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Cafe+Vale+Kurabayashi+Building%2C+2-7-7+Sarugakucho%2C+Chiyoda+City%2C+Tokyo+101-0064",
   "tags": [],
@@ -8800,7 +9462,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mandarake+%E3%81%BE%E3%82%93%E3%81%A0%E3%82%89%E3%81%91+Tokyo+Japan",
   "tags": [
@@ -8843,7 +9506,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Nakano+Broadway+%E4%B8%AD%E9%87%8E%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4+Tokyo+Japan",
   "tags": [
@@ -8933,7 +9597,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Onnazaka+2-4-7+Sarugakucho%2C+Chiyoda+City%2C+Tokyo",
   "tags": [
@@ -9026,7 +9691,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Reze+phone+booth+1-44+Kanda-Jimbocho%2C+Chiyoda+City+%28per+%40otakuintokyo%29",
   "tags": [
@@ -9160,7 +9826,8 @@
   "source_collection": [
    "japan",
    "travel",
-   "cooking"
+   "cooking",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Secret+mangaka+bar+Tokyo+Japan",
   "tags": [
@@ -9379,7 +10046,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Tokyo+Hobby+Center+Japan",
   "tags": [
@@ -9513,7 +10181,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Capybara+Cafe+Tokyo+Japan",
   "tags": [],
@@ -9557,7 +10226,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Pok%C3%A9mon+Cafe+Tokyo+%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%95%E3%82%A7+Japan",
   "tags": [],
@@ -9599,7 +10269,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Hikiniku+to+Come+%E6%8C%BD%E8%82%89%E3%81%A8%E7%B1%B3+Tokyo+Japan",
   "tags": [],
@@ -9642,7 +10313,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ikina+Sushi+Dokoro+%E7%B2%8B%E3%81%AA%E9%AE%A8%E5%87%A6+Tokyo+Japan",
   "tags": [],
@@ -10086,7 +10758,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=teamLab+Borderless+%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%9C%E3%83%BC%E3%83%80%E3%83%AC%E3%82%B9+Tokyo+Japan",
   "tags": [
@@ -10132,7 +10805,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=teamLab+Planets+TOKYO+%E3%83%81%E3%83%BC%E3%83%A0%E3%83%A9%E3%83%9C%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%84+Japan",
   "tags": [
@@ -10178,7 +10852,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Immersive+Fort+Tokyo+1-3-15+Aomi%2C+Koto+City%2C+Tokyo+135-0064",
   "tags": [],
@@ -10221,7 +10896,8 @@
    "https://www.instagram.com/p/DRt796NmDcX/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Meguro+River+Tokyo+Japan",
   "tags": [
@@ -10306,7 +10982,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Todoroki+Valley+1-22+Todoroki%2C+Setagaya-ku%2C+Tokyo+158-0091",
   "tags": [],
@@ -10346,7 +11023,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Akihabara+%E7%A7%8B%E8%91%89%E5%8E%9F+Tokyo+Japan",
   "tags": [
@@ -10392,7 +11070,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Asakusa+%E6%B5%85%E8%8D%89+Tokyo+Japan",
   "tags": [
@@ -10435,7 +11114,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ginza+%E9%8A%80%E5%BA%A7+Tokyo+Japan",
   "tags": [
@@ -10479,7 +11159,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Harajuku+%E5%8E%9F%E5%AE%BF+Tokyo+Japan",
   "tags": [],
@@ -10519,7 +11200,8 @@
    "https://www.instagram.com/p/DRt796NmDcX/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ikebukuro+Tokyo+Japan",
   "tags": [
@@ -10604,7 +11286,8 @@
    "https://www.instagram.com/p/DRt796NmDcX/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Minato+Tokyo+Japan",
   "tags": [
@@ -10647,7 +11330,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shibuya+%E6%B8%8B%E8%B0%B7+Tokyo+Japan",
   "tags": [
@@ -10689,7 +11373,8 @@
    "https://www.instagram.com/p/DRt796NmDcX/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shimokitazawa+Tokyo+Japan",
   "tags": [
@@ -10732,7 +11417,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Tokyo+Bay+Area+Japan",
   "tags": [],
@@ -10774,7 +11460,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Asagaya+Drift+Tokyo+Japan",
   "tags": [
@@ -10815,7 +11502,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=CIRCUS+Tokyo+Japan",
   "tags": [
@@ -10856,7 +11544,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Forestlimit+Tokyo+Japan",
   "tags": [
@@ -10940,7 +11629,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=HVEN+Tokyo+Japan",
   "tags": [
@@ -10985,7 +11675,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Heavy+Sick+Zero+Tokyo+Japan",
   "tags": [
@@ -11071,7 +11762,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=MOGRA+Matsubishi+Bldg+B1F%2C+3-11-%3F+Sotokanda%2FAkihabara%2C+Taito%2FChiyoda+%28Google+listing%3A+110-0006+Taito%2C+Akihabara+3-11%29",
   "tags": [
@@ -11113,7 +11805,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=OHJO+BLDG+Tokyo+Japan",
   "tags": [
@@ -11158,7 +11851,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Roppongi+CUBE+Tokyo+Japan",
   "tags": [
@@ -11202,7 +11896,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=SPACE+Tokyo+Japan",
   "tags": [
@@ -11247,7 +11942,8 @@
    "https://www.instagram.com/p/DRt796NmDcX/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shinjuku+%E6%96%B0%E5%AE%BF+%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81+Tokyo+Japan",
   "tags": [
@@ -11289,7 +11985,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Suica+Penguin+Square+Suica%E3%81%AE%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E5%BA%83%E5%A0%B4+Tokyo+Japan",
   "tags": [
@@ -11332,7 +12029,8 @@
    "https://www.instagram.com/reel/DQMPl-gAXei/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=club+asia+1-8+Maruyamacho%2C+Shibuya%2C+Tokyo+150-0044",
   "tags": [
@@ -11432,6 +12130,46 @@
   ]
  },
  {
+  "id": "jp-animate-ikebukuro-f63cb5ee",
+  "name": "Animate Ikebukuro (flagship)",
+  "native_name": "アニメイト池袋本店",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "Tokyo",
+  "city": "Tokyo",
+  "neighborhood": "Ikebukuro",
+  "address": "1-20-7 Higashi-Ikebukuro, Toshima-ku, Tokyo",
+  "lat": 35.73131,
+  "lon": 139.715543,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '1-20-7 Higashi-Ikebukuro, Toshima-ku, Tokyo': 7, Higashi-Ikebukuro 1, Higashi-Ikebukuro, Toshima, Tokyo, 170-0013, Japan",
+  "category": "shopping",
+  "subcategory": "anime store",
+  "what_to_do": "Eight floors of anime and manga goods.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOT0ptLkWRS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Animate+Ikebukuro+1-20-7+Higashi-Ikebukuro%2C+Toshima-ku%2C+Tokyo",
+  "tags": [
+   "anime"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "jp-bazzstore-koenji-08d33f35",
   "name": "BAZZSTORE Koenji (Pal Shopping Street)",
   "native_name": "古着屋 BAZZSTORE 高円寺パル商店街店",
@@ -11504,7 +12242,8 @@
    "https://www.instagram.com/reel/DQsPFEZkpB2/"
   ],
   "source_collection": [
-   "japan"
+   "japan",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=BIC+Camera+Shibuya+%E3%83%93%E3%83%83%E3%82%AF%E3%82%AB%E3%83%A1%E3%83%A9+%E6%B8%8B%E8%B0%B7+Tokyo+Japan",
   "tags": [
@@ -11813,7 +12552,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Takeshita+Street+%E7%AB%B9%E4%B8%8B%E9%80%9A%E3%82%8A+Tokyo+Japan",
   "tags": [],
@@ -11899,7 +12639,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Togoshi+Ginza+Shopping+Street+3-1+Hiratsuka%2C+Shinagawa-ku%2C+Tokyo+142-0051",
   "tags": [],
@@ -11941,7 +12682,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Tokyo+City+Flea+Market+2-1+Katsushima%2C+Shinagawa-ku%2C+Tokyo+140-0012",
   "tags": [
@@ -12032,7 +12774,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Azabudai+Hills+%E9%BA%BB%E5%B8%83%E5%8F%B0%E3%83%92%E3%83%AB%E3%82%BA+Tokyo+Japan",
   "tags": [
@@ -12200,7 +12943,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Rainbow+Bridge+%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8+Tokyo+Japan",
   "tags": [],
@@ -12239,7 +12983,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shibuya+Sakura+Stage+%E6%B8%8B%E8%B0%B7%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8+Tokyo+Japan",
   "tags": [
@@ -12284,7 +13029,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shibuya+Scramble+Crossing+%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E4%BA%A4%E5%B7%AE%E7%82%B9+Tokyo+Japan",
   "tags": [
@@ -12617,7 +13363,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Meiji+Jingu+%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE+Tokyo+Japan",
   "tags": [],
@@ -12741,7 +13488,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Shibuya+SKY+Observation+Deck+%E6%B8%8B%E8%B0%B7%E3%82%B9%E3%82%AB%E3%82%A4+Tokyo+Japan",
   "tags": [],
@@ -12782,7 +13530,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Tanize+Suspension+Bridge+%E8%B0%B7%E7%80%AC%E3%81%AE%E5%90%8A%E3%82%8A%E6%A9%8B+Totsukawa%2C+Nara+Japan",
   "tags": [],
@@ -12823,7 +13572,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Toyama+%E5%AF%8C%E5%B1%B1+Japan",
   "tags": [],
@@ -12864,7 +13614,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mt+Tate+%E7%AB%8B%E5%B1%B1+Toyama+Japan",
   "tags": [],
@@ -13075,7 +13826,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Hokuto+%E5%8C%97%E6%9D%9C+Yamanashi+Japan",
   "tags": [],
@@ -13116,7 +13868,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Mt+Fuji+%E5%AF%8C%E5%A3%AB%E5%B1%B1+%E5%B1%B1%E9%A0%82+Yamanashi%2FShizuoka+Japan",
   "tags": [],
@@ -13155,7 +13908,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Fujiyama+%2F+Mt+Fuji+area+%E5%AF%8C%E5%A3%AB%E5%B1%B1+Yamanashi%2FShizuoka+Japan",
   "tags": [],
@@ -13194,7 +13948,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Daikoku+PA+%E5%A4%A7%E9%BB%92%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%AA%E3%82%A2+Yokohama+Japan",
   "tags": [
@@ -13444,7 +14199,8 @@
    "https://www.instagram.com/reel/DfXHsuKxI_w/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Everest+Base+Camp+trek+Nepal",
   "tags": [
@@ -13779,7 +14535,8 @@
   ],
   "source_collection": [
    "japan",
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=U2+MTV+movie+rooms+%E2%80%94+Wannian+branch+9F%2C+70+Xining+South+Road%2C+Wanhua+District%2C+Taipei",
   "tags": [],
@@ -14028,7 +14785,8 @@
    "https://www.instagram.com/reel/DfXHsuKxI_w/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Ha+Giang+Loop+Vietnam",
   "tags": [
@@ -14070,7 +14828,8 @@
    "https://www.instagram.com/reel/DcWkTF-qZmU/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Tomorrowland+Boom+Belgium",
   "tags": [
@@ -14113,7 +14872,8 @@
    "https://www.instagram.com/reel/DfXHsuKxI_w/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Croatian+islands+sailing+trip+Croatia",
   "tags": [
@@ -14157,7 +14917,8 @@
    "https://www.instagram.com/reel/DQfNB3RkphC/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Prague+streets+at+night+Praha+Czechia",
   "tags": [
@@ -14282,7 +15043,8 @@
    "https://www.instagram.com/reel/DfXHsuKxI_w/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Iceland+Ring+Road+Iceland",
   "tags": [
@@ -14967,6 +15729,48 @@
   "review_reasons": []
  },
  {
+  "id": "nl-amsterdam-dance-event-32da3be3",
+  "name": "Amsterdam Dance Event (ADE)",
+  "native_name": "",
+  "continent": "Europe",
+  "country": "Netherlands",
+  "region": "North Holland",
+  "city": "Amsterdam",
+  "neighborhood": "",
+  "address": "",
+  "lat": 52.37308,
+  "lon": 4.892453,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Amsterdam, Netherlands': Amsterdam, North Holland, Netherlands",
+  "category": "nightlife",
+  "subcategory": "electronic music festival and conference (October)",
+  "what_to_do": "Club nights and showcases across the city during ADE week each October.",
+  "price": "",
+  "hours": "",
+  "best_time": "October (ADE week)",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/Dew0OxoIIhg/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Amsterdam+Dance+Event+Netherlands",
+  "tags": [
+   "underground music",
+   "night",
+   "bucket list"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "no-bakkanosi-hike-a4bd24e2",
   "name": "Bakkanosi hike (from Jordalen)",
   "native_name": "",
@@ -14995,7 +15799,8 @@
    "https://www.instagram.com/reel/DPpV7PdjB7G/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Bakkanosi+hike+Aurland+%28N%C3%A6r%C3%B8yfjorden%29+Norway",
   "tags": [
@@ -15508,6 +16313,46 @@
   "review_reasons": []
  },
  {
+  "id": "ca-kamen-ramen-382f6693",
+  "name": "Kamen Ramen",
+  "native_name": "",
+  "continent": "North America",
+  "country": "Canada",
+  "region": "Ontario",
+  "city": "Mississauga",
+  "neighborhood": "",
+  "address": "Unit 1, 720 Burnhamthorpe Rd W, Mississauga, ON L5C 3G1",
+  "lat": 43.577742,
+  "lon": -79.651455,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '720 Burnhamthorpe Road West, Mississauga, Ontario': 720, Burnhamthorpe Road West, Erindale, Mississauga, Peel Region, Ontario, L5C 3X3, Canada",
+  "category": "food",
+  "subcategory": "ramen",
+  "what_to_do": "Ramen and Japanese small plates.",
+  "price": "",
+  "hours": "Mon–Sat 11:30–22:00, closed Sun",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DJ721D9RSjT/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Kamen+Ramen+Unit+1%2C+720+Burnhamthorpe+Rd+W%2C+Mississauga%2C+ON+L5C+3G1",
+  "tags": [
+   "rainy day"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "ca-dufferin-terrace-chateau-frontenac-243a9cdb",
   "name": "Dufferin Terrace & Château Frontenac",
   "native_name": "Terrasse Dufferin / Château Frontenac",
@@ -15750,7 +16595,8 @@
    "https://www.instagram.com/reel/DdQjs2rRv2L/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Cars+Land+%E2%80%94+Radiator+Springs+Anaheim+United+States",
   "tags": [
@@ -15921,7 +16767,8 @@
    "https://www.instagram.com/reel/DMQN5s-MFyh/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Catalina+Island+Avalon+United+States",
   "tags": [
@@ -15932,6 +16779,87 @@
   ],
   "added_date": "2026-11-28",
   "km_from_home": 3149,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "us-blue-ridge-rail-bikes-511878f2",
+  "name": "Blue Ridge Rail Bikes (Blue Ridge Scenic Railway)",
+  "native_name": "",
+  "continent": "North America",
+  "country": "United States",
+  "region": "Georgia",
+  "city": "Blue Ridge",
+  "neighborhood": "",
+  "address": "241 Depot Street, Blue Ridge, GA 30513",
+  "lat": 34.865558,
+  "lon": -84.324734,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '241 Depot Street, Blue Ridge, GA 30513': Blue Ridge Scenic Railway, 241, Depot Street, Downtown, Blue Ridge, Fannin County, Georgia, 30513, United States",
+  "category": "activity/experience",
+  "subcategory": "motor-assisted rail bikes",
+  "what_to_do": "Ride pedal-assisted rail bikes on an 11-mile round trip through the North Georgia mountains, creeks and vineyards.",
+  "price": "About $67–75 per seat (Dec 2026 listing)",
+  "hours": "",
+  "best_time": "Fall color (October–early November)",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/Deh8ENORubL/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Blue+Ridge+Rail+Bikes+241+Depot+Street%2C+Blue+Ridge%2C+GA+30513",
+  "tags": [
+   "Atlanta day trip",
+   "road trip"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": 97,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "us-nan-xiang-soup-dumplings-db790f7d",
+  "name": "Nan Xiang Soup Dumplings (Mall of Georgia)",
+  "native_name": "南翔小笼包",
+  "continent": "North America",
+  "country": "United States",
+  "region": "Georgia",
+  "city": "Buford",
+  "neighborhood": "Mall of Georgia",
+  "address": "3333 Buford Dr, Suite 2022E, Buford, GA 30519",
+  "lat": 34.072996,
+  "lon": -83.984027,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '3333 Buford Drive, Buford, GA 30519': 3333, Buford Drive, Mall of Georgia, Gravel Springs, Buford, Gwinnett County, Georgia, 30519, United States",
+  "category": "food",
+  "subcategory": "Shanghai soup dumplings (xiao long bao)",
+  "what_to_do": "Hand-folded soup dumplings (Lucky Six basket), pan-fried pork buns, sticky ribs, scallion pancake.",
+  "price": "",
+  "hours": "Daily 11am–10pm (listings checked Dec 2026); no reservations, weekend waits 90 min–2 h.",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Verified Dec 7, 2026: Apple Maps, nanxiangxiaolongbao.com, Atlanta Magazine (Aug 11, 2026) — 3333 Buford Dr Ste 2022E, Buford; daily 11am–10pm.",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DbWi6j8R2-h/"
+  ],
+  "source_collection": [
+   "cooking"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Nan+Xiang+Soup+Dumplings+3333+Buford+Dr%2C+Suite+2022E%2C+Buford%2C+GA+30519",
+  "tags": [
+   "Atlanta metro"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": 17,
   "needs_review": false,
   "review_reasons": []
  },
@@ -17737,7 +18665,8 @@
    "https://www.instagram.com/reel/DS-7O6IEWU0/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Miracle+Mile%2C+Coral+Gables+United+States",
   "tags": [
@@ -17821,7 +18750,8 @@
    "https://www.instagram.com/reel/DUlA5IVj5bF/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Interactive+Combat+League+Detroit+United+States",
   "tags": [
@@ -17919,6 +18849,48 @@
   "added_date": "2026-11-18",
   "km_from_home": 18,
   "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "us-artistea-9e3081aa",
+  "name": "ARTiSTEA",
+  "native_name": "",
+  "continent": "North America",
+  "country": "United States",
+  "region": "Georgia",
+  "city": "Duluth",
+  "neighborhood": "",
+  "address": "3545 Peachtree Industrial Blvd, Suite 12, Duluth, GA 30096",
+  "lat": 34.002593,
+  "lon": -84.171439,
+  "geo_confidence": "none",
+  "geo_match": "",
+  "category": "activity/experience",
+  "subcategory": "make-your-own plushie / art cafe",
+  "what_to_do": "Sew your own plushie with staff help (about $30-35, 1-2 hours) and get a boba tea.",
+  "price": "About $30-35 per plushie (creator spent $40 with a drink).",
+  "hours": "Mon–Thu 11am–10pm, Fri–Sat 11am–11pm, Sun noon–10pm (artistea.shop, checked Dec 2026)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Verified Dec 7, 2026 on maps/web: 3545 Peachtree Industrial Blvd Ste 12, Duluth GA 30096.",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DfucukoRDOF/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=ARTiSTEA+3545+Peachtree+Industrial+Blvd%2C+Suite+12%2C+Duluth%2C+GA+30096",
+  "tags": [
+   "Atlanta metro",
+   "rainy day",
+   "date idea"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
   "review_reasons": []
  },
  {
@@ -18268,6 +19240,46 @@
   "review_reasons": []
  },
  {
+  "id": "us-long-time-no-see-hot-pot-c7a58fd3",
+  "name": "Long Time No See Hot Pot (Duluth)",
+  "native_name": "好久不见火锅",
+  "continent": "North America",
+  "country": "United States",
+  "region": "Georgia",
+  "city": "Duluth",
+  "neighborhood": "",
+  "address": "2180 Pleasant Hill Rd, Suite A3, Duluth, GA 30096",
+  "lat": 33.961697,
+  "lon": -84.134563,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '2180 Pleasant Hill Road, Duluth, GA 30096': Pleasant Hill Road, Duluth, Gwinnett County, Georgia, 30096, United States",
+  "category": "food",
+  "subcategory": "all-you-can-eat Chinese hot pot",
+  "what_to_do": "AYCE hot pot with freshly hand-cut beef (Signature set), eight soup bases, tablet ordering, self-serve bar and unlimited Häagen-Dazs.",
+  "price": "Basic $36.99 / Signature $48.99 / Premium $59.99 (member $32.99 / $42.99 / $52.99; one member per table gets everyone the member price; free birthday meal for members).",
+  "hours": "Daily noon–10pm (listings checked Dec 2026).",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "Verified Dec 7, 2026: Apple Maps + Pearl + Gwinnett inspection record list 2180 Pleasant Hill Rd A3, Duluth; daily noon–10pm.",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DaRoU4NMeDD/"
+  ],
+  "source_collection": [
+   "cooking"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Long+Time+No+See+Hot+Pot+2180+Pleasant+Hill+Rd%2C+Suite+A3%2C+Duluth%2C+GA+30096",
+  "tags": [
+   "Atlanta metro"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": 5,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "us-oraora-sushi-buffet-1bfeba46",
   "name": "Oraora Sushi Buffet",
   "native_name": "",
@@ -18392,6 +19404,48 @@
   ],
   "added_date": "2026-11-18",
   "km_from_home": 3,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "us-american-dream-429240e8",
+  "name": "American Dream",
+  "native_name": "",
+  "continent": "North America",
+  "country": "United States",
+  "region": "New Jersey",
+  "city": "East Rutherford",
+  "neighborhood": "",
+  "address": "1 American Dream Way, East Rutherford, NJ 07073",
+  "lat": 40.808857,
+  "lon": -74.071561,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '1 American Dream Way, East Rutherford, NJ 07073': SEA LIFE New Jersey Aquarium, 1, American Dream Way, East Rutherford, Bergen County, New Jersey, 07073, United States",
+  "category": "activity/experience",
+  "subcategory": "mega-mall with indoor theme park, water park and ski slope",
+  "what_to_do": "Indoor theme park (Nickelodeon Universe), DreamWorks Water Park, indoor ski slope and shopping in one building.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DTy_X6pDdNj/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=American+Dream+1+American+Dream+Way%2C+East+Rutherford%2C+NJ+07073",
+  "tags": [
+   "rainy day",
+   "thrill",
+   "winter"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": 1167,
   "needs_review": false,
   "review_reasons": []
  },
@@ -18602,7 +19656,8 @@
    "https://www.instagram.com/reel/DPzV8T0Caso/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Badlands+National+Park+Interior+United+States",
   "tags": [
@@ -18688,7 +19743,8 @@
    "https://www.instagram.com/reel/DLRGXyHOH6h/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Grand+Teton+National+Park+Jackson+United+States",
   "tags": [
@@ -18831,6 +19887,47 @@
   "review_reasons": []
  },
  {
+  "id": "us-medley-3795c8c2",
+  "name": "Medley (Johns Creek)",
+  "native_name": "",
+  "continent": "North America",
+  "country": "United States",
+  "region": "Georgia",
+  "city": "Johns Creek",
+  "neighborhood": "",
+  "address": "11650 Johns Creek Pkwy, Johns Creek, GA",
+  "lat": 34.061792,
+  "lon": -84.165586,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '11650 Johns Creek Pkwy, Johns Creek, GA': 11650, Johns Creek Parkway, Johns Creek, Fulton County, Georgia, 30097, United States",
+  "category": "neighborhood",
+  "subcategory": "mixed-use shopping and dining district",
+  "what_to_do": "Walk the new 43-acre district of shops, restaurants, entertainment and green space.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DfGBWoaJDWn/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Medley+11650+Johns+Creek+Pkwy%2C+Johns+Creek%2C+GA",
+  "tags": [
+   "Atlanta metro",
+   "free"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": 7,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
   "id": "us-the-bep-teahouse-36bc36cc-290",
   "name": "The Bep Teahouse (Johns Creek)",
   "native_name": "",
@@ -18944,7 +20041,8 @@
    "https://www.instagram.com/reel/DMQN5s-MFyh/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Jetski2Catalina+Long+Beach+%2F+Avalon+United+States",
   "tags": [
@@ -19038,6 +20136,47 @@
   ],
   "added_date": "2026-11-28",
   "km_from_home": 3460,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "us-mercer-labs-2fa2ccdb",
+  "name": "Mercer Labs",
+  "native_name": "",
+  "continent": "North America",
+  "country": "United States",
+  "region": "New York",
+  "city": "New York",
+  "neighborhood": "Financial District",
+  "address": "21 Dey St, New York, NY 10007",
+  "lat": 40.710759,
+  "lon": -74.010453,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim '21 Dey St, New York, NY 10007': MĒRCER LABS, 21, Dey Street, Financial District, Manhattan Community Board 1, Manhattan, New York County, New York, 10007, United States",
+  "category": "activity/experience",
+  "subcategory": "immersive art & technology museum",
+  "what_to_do": "Immersive exhibition 'Maestros and the Machines' (light, sound, mirrors); 60–90 min.",
+  "price": "About $52 adult; timed tickets",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DJPqXIDt2_i/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Mercer+Labs+21+Dey+St%2C+New+York%2C+NY+10007",
+  "tags": [
+   "date idea",
+   "rainy day"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": 1164,
   "needs_review": false,
   "review_reasons": []
  },
@@ -19497,7 +20636,8 @@
    "https://www.instagram.com/reel/DPzV8T0Caso/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Glacier+National+Park+West+Glacier+United+States",
   "tags": [
@@ -19669,7 +20809,8 @@
    "https://www.instagram.com/reel/DRhLU12k9Bg/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Castlepoint+New+Zealand",
   "tags": [
@@ -19683,6 +20824,394 @@
   "review_reasons": [
    "Identity likely — confirm in reel/comments"
   ]
+ },
+ {
+  "id": "xx-barskoon-waterfall-c2a505f2",
+  "name": "Barskoon Waterfall",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "Issyk-Kul",
+  "city": "Barskoon",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.157925,
+  "lon": 77.604401,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Barskoon, Kyrgyzstan': Barskoon, Jeti-Ögüz District, Issyk-Kul Region, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Waterfalls up the Barskoon gorge.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Barskoon+Waterfall+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "xx-ala-archa-national-park-2324e582",
+  "name": "Ala-Archa National Park",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "",
+  "city": "Bishkek",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.655949,
+  "lon": 74.49553,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Ala-Archa National Park, Kyrgyzstan': Ala Archa National Park, М-010, Alamüdün District, Chuy Region, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Alpine park 40 km south of Bishkek; day hikes to glaciers.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Ala-Archa+National+Park+Bishkek+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — confirm in reel/comments"
+  ]
+ },
+ {
+  "id": "xx-bokonbayevo-eagle-hunting-show-c2498187",
+  "name": "Bokonbayevo eagle hunting show",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "Issyk-Kul",
+  "city": "Bokonbayevo",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.114131,
+  "lon": 76.996203,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Bokonbayevo, Kyrgyzstan': Bökönbaev, Tong District, Issyk-Kul Region, 722300, Kyrgyzstan",
+  "category": "activity/experience",
+  "subcategory": "",
+  "what_to_do": "Traditional golden-eagle hunting demonstration in the villages near Bokonbayevo.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Bokonbayevo+eagle+hunting+show+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "xx-chon-kemin-valley-e6bc0512",
+  "name": "Chon-Kemin Valley",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "",
+  "city": "Chon-Kemin",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.922673,
+  "lon": 77.210931,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Chon-Kemin, Kyrgyzstan': Chon-Kemin, Kemin District, Chuy Region, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Green national-park valley; rafting and horse riding.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Chon-Kemin+Valley+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — confirm in reel/comments"
+  ]
+ },
+ {
+  "id": "xx-ak-sai-canyon-ca6ad5dc",
+  "name": "Ak-Sai Canyon (Mars canyons)",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "Issyk-Kul",
+  "city": "Issyk-Kul",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.189407,
+  "lon": 76.842729,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Ak-Sai canyon, Issyk-Kul, Kyrgyzstan': Ak Sai Canyon (\"Forgotten Rivers\"), Tong District, Issyk-Kul Region, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Red 'Mars' canyons with deep ravines and lake views.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Ak-Sai+Canyon+Issyk-Kul+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "xx-fairytale-canyon-975c3df1",
+  "name": "Fairytale Canyon (Skazka)",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "Issyk-Kul",
+  "city": "Issyk-Kul",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.156641,
+  "lon": 77.35402,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Skazka Canyon, Kyrgyzstan': Fairy Tale Canyon, Tong District, Issyk-Kul Region, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Red-and-orange eroded rock 'fairytale' formations on the south shore.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Fairytale+Canyon+Issyk-Kul+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "xx-issyk-kul-lake-c8388c44",
+  "name": "Issyk-Kul Lake",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "Issyk-Kul",
+  "city": "Issyk-Kul",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.46204,
+  "lon": 77.078986,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Issyk-Kul, Kyrgyzstan': Issyk-Kul, Issyk-Kul Region, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Huge alpine lake ringed by the Tian Shan; beaches and swims.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Issyk-Kul+Lake+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "id": "xx-jyrgalan-valley-c747ea9d",
+  "name": "Jyrgalan Valley",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "Issyk-Kul",
+  "city": "Jyrgalan",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.608402,
+  "lon": 79.009666,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Jyrgalan, Kyrgyzstan': Jyrgalan, Ak-Suu District, Issyk-Kul Region, 721806, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Alpine valley for hiking/horse trekking east of Karakol.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Jyrgalan+Valley+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — confirm in reel/comments"
+  ]
+ },
+ {
+  "id": "xx-kok-moinok-canyon-12850cf7",
+  "name": "Kok-Moinok Canyon",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "",
+  "city": "Kochkor",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.456561,
+  "lon": 76.048207,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Kok-Moinok, Kyrgyzstan': Kok-Moinok - 1, Tong District, Issyk-Kul Region, Kyrgyzstan",
+  "category": "nature",
+  "subcategory": "",
+  "what_to_do": "Red sandstone canyons (Kok-Moinok / 'Seven Canyons' area) east of Kochkor.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Kok-Moinok+Canyon+Kochkor+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — confirm in reel/comments"
+  ]
+ },
+ {
+  "id": "xx-tong-marina-hotel-1710482f",
+  "name": "Tong Marina hotel",
+  "native_name": "",
+  "continent": "Other",
+  "country": "Kyrgyzstan",
+  "region": "Issyk-Kul",
+  "city": "Tong",
+  "neighborhood": "",
+  "address": "",
+  "lat": 42.154816,
+  "lon": 77.044787,
+  "geo_confidence": "medium",
+  "geo_match": "Nominatim 'Tong, Issyk-Kul, Kyrgyzstan': Tong, Tong District, Issyk-Kul Region, 722300, Kyrgyzstan",
+  "category": "hotel",
+  "subcategory": "futuristic beach aparthotel",
+  "what_to_do": "Futuristic beachfront aparthotel on Issyk-Kul's south shore.",
+  "price": "",
+  "hours": "",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "verified",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DOOUy7XEZbS/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Tong+Marina+hotel+Kyrgyzstan",
+  "tags": [],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
  },
  {
   "id": "cl-w-trek-torres-del-paine-7c2ff78e",
@@ -19713,7 +21242,8 @@
    "https://www.instagram.com/reel/DfXHsuKxI_w/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=W+Trek%2C+Torres+del+Paine+Chile",
   "tags": [
@@ -19755,7 +21285,8 @@
    "https://www.instagram.com/reel/DOLjYAJkaYq/"
   ],
   "source_collection": [
-   "travel"
+   "travel",
+   "fun"
   ],
   "maps_link": "https://www.google.com/maps/search/?api=1&query=Huacachina+sand+dunes+Peru",
   "tags": [
@@ -19767,5 +21298,48 @@
   "km_from_home": null,
   "needs_review": false,
   "review_reasons": []
+ },
+ {
+  "id": "pe-cerro-blanco-25f137d6",
+  "name": "Cerro Blanco (Nazca)",
+  "native_name": "",
+  "continent": "South America",
+  "country": "Peru",
+  "region": "Ica",
+  "city": "Nazca",
+  "neighborhood": "",
+  "address": "",
+  "lat": -14.867489,
+  "lon": -74.83286,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Cerro Blanco, Nazca, Peru': Cerro Blanco, Vista Alegre, Province of Nasca, Ica, Peru",
+  "category": "nature",
+  "subcategory": "giant sand dune — sandboarding / sand skiing",
+  "what_to_do": "Pre-dawn guided hike (3–4 h) to the ~2,078 m summit, then sandboard or ski the 800 m+ descent.",
+  "price": "Shared tours about US$75–90 (2-person minimum).",
+  "hours": "",
+  "best_time": "Start 4–5 a.m. to beat the heat",
+  "how_to_get_there": "",
+  "tips": "",
+  "verification": "likely",
+  "verification_note": "reel (caption / speech / on-screen text / comments), extracted 2026-12-07",
+  "open_status": "",
+  "sources": [
+   "https://www.instagram.com/reel/DO6YvWkjG5V/"
+  ],
+  "source_collection": [
+   "fun"
+  ],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Cerro+Blanco+Nazca+Peru",
+  "tags": [
+   "adventure",
+   "sunrise"
+  ],
+  "added_date": "2026-12-07",
+  "km_from_home": null,
+  "needs_review": true,
+  "review_reasons": [
+   "Identity likely — Caption says 'one of the highest dunes in the world' near Nazca but doesn't name it; Cerro Blanco is the well-known one (tour sites)."
+  ]
  }
 ]
