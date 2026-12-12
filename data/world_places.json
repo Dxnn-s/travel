@@ -21593,5 +21593,39 @@
   "review_reasons": [
    "Identity likely — Caption says 'one of the highest dunes in the world' near Nazca but doesn't name it; Cerro Blanco is the well-known one (tour sites)."
   ]
+ },
+ {
+  "id": "jp-ginza-happo-shinjuku-9910708e",
+  "name": "Ginza Happo - Shinjuku",
+  "native_name": "",
+  "continent": "Asia",
+  "country": "Japan",
+  "region": "",
+  "city": "Tokyo",
+  "neighborhood": "Shinjuku (Shinjuku 5-chome)",
+  "address": "3F, 5-17-13 Shinjuku, Shinjuku City, Tokyo 160-0022, Japan. Phone 03-6233-9178.",
+  "lat": 35.69284,
+  "lon": 139.705085,
+  "geo_confidence": "high",
+  "geo_match": "Nominatim 'Ginza Happo Shinjuku': Ginza Happo (restaurant), 靖国通り, 新宿五丁目, 新宿, 新宿区, 東京都, Japan (OSM node 13278282772); point is inside the 新宿五丁目 boundary",
+  "category": "food",
+  "subcategory": "restaurant (all-you-can-eat seafood)",
+  "what_to_do": "All-you-can-eat seafood restaurant on the 3rd floor in Shinjuku 5-chome.",
+  "price": "Google Maps price level $$$$",
+  "hours": "Daily 11:30 AM – 10:00 PM (Google Maps)",
+  "best_time": "",
+  "how_to_get_there": "",
+  "tips": "Google Maps rating 4.6 (2,072 reviews).",
+  "verification": "verified",
+  "verification_note": "Added by Dennis himself on Dec 12, 2026 (not from a reel). Details verified on Google Maps: 3F, 5-17-13 Shinjuku, Shinjuku City, Tokyo 160-0022; phone 03-6233-9178; daily 11:30 AM – 10:00 PM; 4.6 (2,072 reviews), $$$$.",
+  "open_status": "open",
+  "sources": [],
+  "source_collection": [],
+  "maps_link": "https://www.google.com/maps/search/?api=1&query=Ginza+Happo+-+Shinjuku+3F%2C+5-17-13+Shinjuku%2C+Shinjuku+City%2C+Tokyo+160-0022%2C+Japan.+Phone+03-6233-9178.",
+  "tags": [],
+  "added_date": "2026-12-12",
+  "km_from_home": null,
+  "needs_review": false,
+  "review_reasons": []
  }
 ]
